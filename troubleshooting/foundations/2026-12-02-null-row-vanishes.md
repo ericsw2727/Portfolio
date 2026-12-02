@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-foundations.svg" width="100%" alt="Troubleshooting · 00 교육과정" />
+</p>
+
 # 정상에도 격리에도 없는 줄이 생김 (NULL 함정)
 
 - 발생일: 2026-12-02 (교육과정 Spark·SQL 실습 복습 중 확인)
@@ -54,4 +60,6 @@ SQL에서도 같은 원리가 드러났습니다. 주문이 없는 회원을 찾
 
 나누는 규칙은 **"참이면 A, 아니면 B"가 아니라 "참이면 A, 거짓이면 B, 모르면?"**까지 정해야 합니다. 그리고 그 결과를 합계 대사로 확인해야 빠진 줄을 발견할 수 있습니다.
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

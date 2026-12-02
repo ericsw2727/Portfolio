@@ -1,8 +1,16 @@
+[← Portfolio](../README.md) &nbsp; / &nbsp; Devlogs
+
+<p>
+  <img src="../assets/readme/devlogs.svg" width="100%" alt="Devlogs — What I built, and why." />
+</p>
+
 # 작업 기록
 
-작업 목표부터 선택 이유, 확인 결과까지 한 단위로 남깁니다. 프로젝트별 폴더로 나눠 두었습니다.
+**작업 목표부터 선택 이유, 확인 결과까지 한 단위로 남깁니다.**
 
-[01 SportsCompass](#01-sportscompass) &nbsp;·&nbsp; [02 KREAM](#02-kream) &nbsp;·&nbsp; [03 NODEVERSE](#03-nodeverse) &nbsp;·&nbsp; [포트폴리오](#포트폴리오)
+| [01 SportsCompass](#01-sportscompass) | [02 KREAM](#02-kream) | [03 NODEVERSE](#03-nodeverse) | [포트폴리오](#포트폴리오) |
+|:---:|:---:|:---:|:---:|
+| **2건** | **1건** | **4건** | **1건** |
 
 <br />
 
@@ -48,8 +56,10 @@
 |---|---|
 | 2026-11-04 | [포트폴리오 기록 구조 구성](portfolio/2026-11-04-portfolio-setup.md) |
 
+<br />
+
 ---
 
 **새 기록 쓰는 법** · [작업 기록 양식](../templates/devlog.md)을 복사해 `devlogs/프로젝트명/YYYY-MM-DD-주제.md`로 저장하고 해당 프로젝트 표에 추가합니다.
 
-[포트폴리오](../README.md)
+[← 포트폴리오](../README.md) &nbsp; · &nbsp; [문제 해결](../troubleshooting/README.md) &nbsp; · &nbsp; [학습 노트](../learning/README.md)

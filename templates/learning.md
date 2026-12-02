@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; [번호 프로젝트명]
+
+<p>
+  <img src="../../assets/readme/strips/learning-프로젝트명.svg" width="100%" alt="Learning note · [번호 프로젝트명]" />
+</p>
+
 # [학습 주제]
 
 - 날짜: YYYY-MM-DD
@@ -27,3 +33,7 @@
 ## 확인할 내용
 
 - [ ] 추가 실습 또는 질문
+
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [프로젝트 보기](../../projects/프로젝트명/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

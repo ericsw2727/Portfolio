@@ -1,8 +1,16 @@
+[← Portfolio](../README.md) &nbsp; / &nbsp; Troubleshooting
+
+<p>
+  <img src="../assets/readme/troubleshooting.svg" width="100%" alt="Troubleshooting — Find the cause. Prove the fix." />
+</p>
+
 # 문제 해결
 
-오류 메시지뿐 아니라 재현 조건과 원인을 확인한 근거를 기록합니다. 프로젝트별 폴더로 나눠 두었습니다.
+**오류 메시지만이 아니라, 재현 조건과 원인을 확인한 근거, 고친 뒤 다시 검증한 결과까지 남깁니다.**
 
-[00 교육과정](#00-교육과정) &nbsp;·&nbsp; [01 SportsCompass](#01-sportscompass) &nbsp;·&nbsp; [02 KREAM](#02-kream) &nbsp;·&nbsp; [03 NODEVERSE](#03-nodeverse)
+| [00 교육과정](#00-교육과정) | [01 SportsCompass](#01-sportscompass) | [02 KREAM](#02-kream) | [03 NODEVERSE](#03-nodeverse) |
+|:---:|:---:|:---:|:---:|
+| **2건** | **2건** | **1건** | **3건** |
 
 <br />
 
@@ -48,8 +56,10 @@
 | 2026-11-20 | [로그인 버튼을 두 번 누르면 CSRF 403 화면이 뜸](nodeverse/2026-11-20-csrf-double-submit.md) | Django · 보안 |
 | 2026-11-25 | [평균 풀이 시간이 "미수집"으로 표시됨](nodeverse/2026-11-25-empty-solve-time.md) | 데이터 계산 |
 
+<br />
+
 ---
 
 **새 기록 쓰는 법** · [문제 해결 양식](../templates/troubleshooting.md)을 복사해 `troubleshooting/프로젝트명/YYYY-MM-DD-문제명.md`로 저장하고, 증상 → 재현 → 원인 → 수정 → 재검증 순서로 씁니다.
 
-[포트폴리오](../README.md)
+[← 포트폴리오](../README.md) &nbsp; · &nbsp; [학습 노트](../learning/README.md) &nbsp; · &nbsp; [작업 기록](../devlogs/README.md)

@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 02 KREAM
+
+<p>
+  <img src="../../assets/readme/strips/learning-kream.svg" width="100%" alt="Learning note · 02 KREAM" />
+</p>
+
 # 최고 유효 개정 고르기: MAX 대신 ROW_NUMBER
 
 - 날짜: 2026-10-15
@@ -58,4 +64,6 @@ SELECT inspection_id, revision, result FROM ranked WHERE rn = 1;
 
 - [ ] MySQL 8 실행 계획(`EXPLAIN`)으로 윈도 함수와 서브쿼리 방식의 비용 비교
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [02 KREAM 프로젝트](../../projects/kream/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

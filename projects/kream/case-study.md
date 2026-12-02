@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [Project 02](README.md) &nbsp; / &nbsp; 상세 기록
+
+<p>
+  <img src="../../assets/readme/strips/case-study-kream.svg" width="100%" alt="Case study · Project 02" />
+</p>
+
 # 2차 프로젝트 | KREAM · AI Ready Data
 
 **레거시 검수 기록을 표준화하고, 추적 가능한 데이터 모델과 운영 개선의 근거로 연결한 데이터 분석 프로젝트**
@@ -133,4 +139,6 @@ Bronze·Silver·Gold는 **MySQL 테이블로 구현한 레이어 구조**입니�
 
 문서 기준: [소스 스냅샷 ba25700](https://github.com/ericsw2727/MLO_2nd_project_KREAM/commit/ba2570024e9b8a2d0c107eed0d4b084934864a45) · 정리일: 2026-11-04
 
-[프로젝트 목록](../README.md) · [포트폴리오](../../README.md)
+---
+
+[← 프로젝트 소개](README.md) &nbsp; · &nbsp; [정제·검증](data-quality.md) &nbsp; · &nbsp; [프로젝트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

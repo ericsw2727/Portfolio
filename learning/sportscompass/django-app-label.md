@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 01 SportsCompass
+
+<p>
+  <img src="../../assets/readme/strips/learning-sportscompass.svg" width="100%" alt="Learning note · 01 SportsCompass" />
+</p>
+
 # Django 앱 이름(name)과 라벨(label)
 
 - 날짜: 2026-09-15
@@ -43,4 +49,6 @@ class SportsAnalyticsConfig(AppConfig):
 
 - [ ] `RenameModel`·`AlterModelTable`로 테이블 이름까지 바꾸는 절차 실습
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [01 SportsCompass 프로젝트](../../projects/sportscompass/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 02 KREAM
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-kream.svg" width="100%" alt="Troubleshooting · 02 KREAM" />
+</p>
+
 # 가장 큰 개정 번호를 고르면 오류 행이 정상으로 채택됨
 
 - 발생일: 2026-10 (정제 규칙 설계 단계)
@@ -37,4 +43,6 @@
 
 "최신"과 "유효"는 다른 조건입니다. 선택 규칙을 먼저 정하고, 선택되지 않은 행이 어디로 갔는지까지 대사해야 결과를 설명할 수 있습니다. → [학습 노트: 최고 유효 개정 고르기](../../learning/kream/sql-best-valid-revision.md)
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [02 KREAM 프로젝트](../../projects/kream/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

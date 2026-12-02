@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [작업 기록](../README.md) &nbsp; / &nbsp; 02 KREAM
+
+<p>
+  <img src="../../assets/readme/strips/devlogs-kream.svg" width="100%" alt="Devlog · 02 KREAM" />
+</p>
+
 # KREAM 분석 결과 저장소 정리
 
 - 날짜: 2026-10-15 ~ 2026-10-16
@@ -27,4 +33,6 @@
 
 - [ ] 개인별 담당 범위 확인 후 프로젝트 페이지에 반영
 
-[작업 기록 목록](../README.md)
+---
+
+[← 작업 기록 목록](../README.md) &nbsp; · &nbsp; [02 KREAM 프로젝트](../../projects/kream/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

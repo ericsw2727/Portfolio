@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # Spark: 시간 창은 "언제 일어났나"로 묶는다
 
 - 날짜: 2026-10-22 (Spark 실습) · 2026-10-27 (Kafka 연동 실습)
@@ -51,4 +57,6 @@
 - [ ] 워터마크를 2분·10분·40분으로 바꿔 스트리밍에서 버려지는 건수 비교
 - [ ] `update`와 `append` 출력 모드에서 창 결과가 나오는 시점 비교
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

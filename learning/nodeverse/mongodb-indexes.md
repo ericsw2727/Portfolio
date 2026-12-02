@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/learning-nodeverse.svg" width="100%" alt="Learning note · 03 NODEVERSE" />
+</p>
+
 # MongoDB 복합 인덱스와 조회 패턴
 
 - 날짜: 2026-11-23
@@ -44,4 +50,6 @@ db.pipeline_learning_events.create_index([('run_id', 1)])                       
 
 - [ ] `explain("executionStats")`로 인덱스 전후 읽은 문서 수 비교
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

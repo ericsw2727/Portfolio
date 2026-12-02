@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [Project 01](README.md) &nbsp; / &nbsp; 데이터 처리
+
+<p>
+  <img src="../../assets/readme/strips/data-processing-sportscompass.svg" width="100%" alt="Data processing · Project 01" />
+</p>
+
 # 데이터 정제와 분석 기준
 
 [프로젝트 소개](README.md) · [검토한 코드 스냅샷](https://github.com/ericsw2727/MLO_1st_SportsCompass/commit/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f)
@@ -84,3 +90,7 @@
 - 프로그램 수·신청률로 실제 고용 수요를 확정하지 않습니다.
 - 합성 신청 데이터는 서비스 시연 자료로 표시합니다.
 - 정제 건수와 분석 지표에는 원천 데이터 시점·기준일·규칙 버전을 함께 기록하는 방향으로 개선합니다.
+
+---
+
+[← 프로젝트 소개](README.md) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [프로젝트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

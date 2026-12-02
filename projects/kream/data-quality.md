@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [Project 02](README.md) &nbsp; / &nbsp; 정제·검증
+
+<p>
+  <img src="../../assets/readme/strips/data-quality-kream.svg" width="100%" alt="Data quality · Project 02" />
+</p>
+
 # KREAM | 데이터 정제와 검증
 
 [프로젝트 소개](README.md) · [원본 저장소](https://github.com/ericsw2727/MLO_2nd_project_KREAM)
@@ -88,3 +94,7 @@ Pandas 검증 코드는 OUTFILE의 SQL NULL인 `\N`을 문자 NULL과 구분하�
 목표 건수에 맞추기 위해 규칙을 바꾸지 않고, 기준 차이와 점검 조건의 미검증 상태를 남겼습니다. 본 문서는 기존 검증 기록을 정리했으며, 이번 작성 과정에서 MySQL 파이프라인이나 Pandas 검증을 다시 실행하지 않았습니다.
 
 [검증 범위와 차이 설명](https://github.com/ericsw2727/MLO_2nd_project_KREAM/blob/ba2570024e9b8a2d0c107eed0d4b084934864a45/docs/VERIFICATION.md) · [프로젝트 소개로 돌아가기](README.md)
+
+---
+
+[← 프로젝트 소개](README.md) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [프로젝트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

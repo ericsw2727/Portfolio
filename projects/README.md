@@ -1,8 +1,12 @@
-<p><a href="../README.md">← Portfolio</a></p>
+[← Portfolio](../README.md) &nbsp; / &nbsp; Projects
+
+<p>
+  <img src="../assets/readme/projects.svg" width="100%" alt="Selected projects" />
+</p>
 
 # Selected projects
 
-데이터를 서비스와 의사결정으로 연결한 세 가지 프로젝트.
+**데이터를 서비스와 의사결정으로 연결한 세 가지 프로젝트.**
 
 <br />
 
@@ -34,6 +38,10 @@
 
 `Django` `MySQL` `MongoDB` `Kafka` `Spark` &nbsp; [프로젝트 보기 →](nodeverse/README.md)
 
+<br />
+
 ---
 
 <sub>새 기록은 [프로젝트 양식](../templates/project.md)을 기준으로 추가합니다.</sub>
+
+[← 포트폴리오](../README.md)

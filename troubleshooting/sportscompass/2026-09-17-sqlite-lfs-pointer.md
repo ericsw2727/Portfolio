@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 01 SportsCompass
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-sportscompass.svg" width="100%" alt="Troubleshooting · 01 SportsCompass" />
+</p>
+
 # 100MB 서비스 DB가 134바이트 파일로 바뀜
 
 - 발생일: 2026-09-17
@@ -37,4 +43,6 @@
 
 이미 추적 중인 파일을 LFS로 옮길 때는 `git lfs migrate`나 LFS 객체 업로드 여부를 먼저 확인해야 합니다. 3차 프로젝트에서 게임 에셋을 개인 저장소로 옮길 때는 `git lfs push --all`로 객체가 다 올라갔는지 먼저 확인했습니다.
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [01 SportsCompass 프로젝트](../../projects/sportscompass/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

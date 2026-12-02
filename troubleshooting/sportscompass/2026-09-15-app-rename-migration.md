@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 01 SportsCompass
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-sportscompass.svg" width="100%" alt="Troubleshooting · 01 SportsCompass" />
+</p>
+
 # 앱 이름을 바꾸면 기존 DB와 마이그레이션이 깨질 위험
 
 - 발생일: 2026-09-15
@@ -49,4 +55,6 @@ class SportsAnalyticsConfig(AppConfig):
 
 이름을 바꾸는 리팩터링도 DB에 남은 식별자를 먼저 확인해야 합니다. 테이블 이름까지 바꾸는 작업은 데이터 이관이 필요한 별도 작업으로 분리했습니다. → [학습 노트: Django 앱 라벨](../../learning/sportscompass/django-app-label.md)
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [01 SportsCompass 프로젝트](../../projects/sportscompass/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

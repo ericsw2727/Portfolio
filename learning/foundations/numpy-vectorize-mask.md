@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # NumPy: 반복문 대신 배열 전체에 한 번에
 
 - 날짜: 2026-09-09 (교육과정 실습)
@@ -70,4 +76,6 @@ mask = temps > 20
 - [ ] `np.where`로 조건에 따라 다른 값을 넣는 방법과 Pandas `where`·`mask` 비교
 - [ ] 브로드캐스팅(모양이 다른 배열끼리 계산) 규칙 정리
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

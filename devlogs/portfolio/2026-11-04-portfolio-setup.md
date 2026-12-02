@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [작업 기록](../README.md) &nbsp; / &nbsp; 포트폴리오
+
+<p>
+  <img src="../../assets/readme/strips/devlogs-portfolio.svg" width="100%" alt="Devlog · 포트폴리오" />
+</p>
+
 # 포트폴리오 기록 구조 구성
 
 - 날짜: 2026-11-04
@@ -24,4 +30,6 @@
 - KREAM 데이터 정제·검증·운영 분석 결과 정리 보완
 - 실제 작업 결과를 바탕으로 문제 해결 및 학습 기록 추가
 
-[작업 기록 목록](../README.md)
+---
+
+[← 작업 기록 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

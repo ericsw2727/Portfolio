@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [Project 03](README.md) &nbsp; / &nbsp; 상세 기록
+
+<p>
+  <img src="../../assets/readme/strips/case-study-nodeverse.svg" width="100%" alt="Case study · Project 03" />
+</p>
+
 # 3차 프로젝트 | NODEVERSE · Learning Observatory
 
 **게임 플레이 기록을 실시간 파이프라인으로 모으고, 관리자 화면에서 학습 진단으로 보여 주는 교육용 게임 플랫폼**
@@ -128,4 +134,6 @@ flowchart TD
 
 문서 기준: [소스 스냅샷 92a6458](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/92a6458613b6857b0256d4c2262da85055423233) · 정리일: 2026-12-02
 
-[프로젝트 목록](../README.md) · [포트폴리오](../../README.md)
+---
+
+[← 프로젝트 소개](README.md) &nbsp; · &nbsp; [프로젝트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-nodeverse.svg" width="100%" alt="Troubleshooting · 03 NODEVERSE" />
+</p>
+
 # 평균 풀이 시간이 "미수집"으로 표시됨
 
 - 발생일: 2026-11-25
@@ -41,4 +47,6 @@
 
 빈 값을 0으로 채우거나 화면에서 숨기지 않고, **다른 경로와 같은 규칙**으로 보완해야 두 경로의 숫자가 일치합니다. 게임이 일시정지를 보내지 않으므로 보완 값에는 쉬는 시간이 포함된다는 한계도 코드 주석에 남겼습니다.
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

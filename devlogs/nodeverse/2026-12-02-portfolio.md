@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [작업 기록](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/devlogs-nodeverse.svg" width="100%" alt="Devlog · 03 NODEVERSE" />
+</p>
+
 # 3차 프로젝트 NODEVERSE 포트폴리오 정리
 
 - 날짜: 2026-12-02
@@ -27,4 +33,6 @@
 
 - [ ] 서버 CI 확장 등 남은 과제 진행 시 기록 추가
 
-[작업 기록 목록](../README.md)
+---
+
+[← 작업 기록 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

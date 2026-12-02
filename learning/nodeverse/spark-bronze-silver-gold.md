@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/learning-nodeverse.svg" width="100%" alt="Learning note · 03 NODEVERSE" />
+</p>
+
 # Spark Structured Streaming과 Bronze·Silver·Gold
 
 - 날짜: 2026-11-21
@@ -40,4 +46,6 @@ Kafka에 쌓인 이벤트를 어떻게 나눠 처리해야 원본도 지키고, 
 - [ ] 작은 예제로 워터마크 지연 시간을 바꿔 가며 늦은 이벤트 처리 비교
 - [ ] Delta `OPTIMIZE`·`VACUUM` 실습
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

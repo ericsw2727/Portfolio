@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-nodeverse.svg" width="100%" alt="Troubleshooting · 03 NODEVERSE" />
+</p>
+
 # 실제 게임 플레이가 관리자 화면에 집계되지 않음
 
 - 발생일: 2026-11-20
@@ -48,4 +54,6 @@
 
 같은 기록이 두 경로로 들어오면 **어느 쪽을 기준으로 셀지**를 먼저 정해야 합니다. 화면이 어떤 컬렉션을 읽는지와 식별자가 무엇인지를 파트 간 규약에 명시하는 것이 재발 방지에 가장 효과적이었습니다.
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

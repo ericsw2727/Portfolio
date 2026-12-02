@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # SQL: JOIN 뒤에 숫자가 부풀어 오르는 이유
 
 - 날짜: 2026-10-12 ~ 2026-10-13 (교육과정 실습)
@@ -77,4 +83,6 @@ JOIN 종류에 따라 행 수가 달라지는 것도 같은 원리입니다.
 - [ ] 품목 합계(`SUM(i.amt)`)와 주문 금액(`total_amt`)이 주문마다 일치하는지 대사
 - [ ] MySQL 8.4에서 같은 쿼리를 다시 실행해 SQLite 결과와 비교
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

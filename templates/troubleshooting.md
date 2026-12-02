@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; [번호 프로젝트명]
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-프로젝트명.svg" width="100%" alt="Troubleshooting · [번호 프로젝트명]" />
+</p>
+
 # [문제 제목]
 
 - 발생일: YYYY-MM-DD
@@ -35,3 +41,7 @@
 ## 배운 점
 
 재발을 줄일 방법과 남은 한계를 작성합니다.
+
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [프로젝트 보기](../../projects/프로젝트명/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

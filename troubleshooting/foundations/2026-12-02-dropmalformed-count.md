@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-foundations.svg" width="100%" alt="Troubleshooting · 00 교육과정" />
+</p>
+
 # 깨진 줄을 버리라고 했는데 count()가 줄지 않음
 
 - 발생일: 2026-12-02 (교육과정 Spark 실습 복습 중 확인)
@@ -48,4 +54,6 @@ d.select("tag_time").count()   # 2008
 
 같은 DataFrame이라도 **어떤 동작으로 확인하느냐**에 따라 숫자가 달라질 수 있습니다. 검증용 숫자는 실제로 값을 읽는 조건으로 세고, 두 가지 방법으로 교차 확인합니다.
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

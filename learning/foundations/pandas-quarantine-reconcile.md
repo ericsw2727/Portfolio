@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # Pandas: 지우지 말고 나누고, 건수로 맞춘다
 
 - 날짜: 2026-10-06 (교육과정 실습)
@@ -59,4 +65,6 @@
 - [ ] 격리 행에 사유 칸(`reason`)을 붙여 사유별 건수까지 대사하기
 - [ ] `validate="one_to_one"`·`indicator=True`로 짝이 없는 행 찾기
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

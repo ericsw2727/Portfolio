@@ -1,8 +1,16 @@
+[← Portfolio](../README.md) &nbsp; / &nbsp; Learning
+
+<p>
+  <img src="../assets/readme/learning.svg" width="100%" alt="Learning notes — What I learned, where I used it." />
+</p>
+
 # 학습 노트
 
-프로젝트에서 실제로 부딪힌 개념을 골라 정리합니다. 프로젝트별 폴더로 나눠 두었습니다.
+**교육과정에서 익히고 프로젝트에서 부딪힌 개념을, 직접 실행한 예제와 함께 정리합니다.**
 
-[00 교육과정](#00-교육과정) &nbsp;·&nbsp; [01 SportsCompass](#01-sportscompass) &nbsp;·&nbsp; [02 KREAM](#02-kream) &nbsp;·&nbsp; [03 NODEVERSE](#03-nodeverse)
+| [00 교육과정](#00-교육과정) | [01 SportsCompass](#01-sportscompass) | [02 KREAM](#02-kream) | [03 NODEVERSE](#03-nodeverse) |
+|:---:|:---:|:---:|:---:|
+| **8건** | **2건** | **1건** | **3건** |
 
 <br />
 
@@ -54,12 +62,13 @@
 | Kafka | [acks, 복제, 보관 기간](nodeverse/kafka-acks-isr-retention.md) |
 | Spark | [Structured Streaming과 Bronze·Silver·Gold](nodeverse/spark-bronze-silver-gold.md) |
 
+<br />
+
 ---
 
-Python·SQL 노트의 예제는 2026-12-02에 직접 다시 실행한 결과입니다. Kafka·Spark·MongoDB 노트는 프로젝트 코드와 설정을 읽고 정리했으며, 따로 실행하지 않은 부분은 노트 안에 표시했습니다.
-
-교육과정 노트의 예제는 실습 데이터로 2026-12-02에 다시 실행한 결과입니다. SQL은 MySQL 대신 SQLite로, Kafka는 브로커 없이 파티셔너 해시 공식으로 다시 계산했고, MongoDB는 실습 때 만든 데이터베이스를 읽기 전용으로 조회했으며 각 노트에 표시했습니다.
+<sub>Python·SQL 노트의 예제는 2026-12-02에 직접 다시 실행한 결과입니다. Kafka·Spark·MongoDB 노트는 프로젝트 코드와 설정을 읽고 정리했으며, 따로 실행하지 않은 부분은 노트 안에 표시했습니다.<br />
+교육과정 노트의 예제는 실습 데이터로 2026-12-02에 다시 실행한 결과입니다. SQL은 MySQL 대신 SQLite로, Kafka는 브로커 없이 파티셔너 해시 공식으로 다시 계산했고, MongoDB는 실습 때 만든 데이터베이스를 읽기 전용으로 조회했으며 각 노트에 표시했습니다.</sub>
 
 **새 노트 쓰는 법** · [학습 기록 양식](../templates/learning.md)을 복사해 `learning/프로젝트명/기술-주제.md`로 저장하고 해당 프로젝트 표에 추가합니다.
 
-[포트폴리오](../README.md)
+[← 포트폴리오](../README.md) &nbsp; · &nbsp; [문제 해결](../troubleshooting/README.md) &nbsp; · &nbsp; [작업 기록](../devlogs/README.md)

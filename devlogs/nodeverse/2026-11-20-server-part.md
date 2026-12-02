@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [작업 기록](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/devlogs-nodeverse.svg" width="100%" alt="Devlog · 03 NODEVERSE" />
+</p>
+
 # 서버 파트 1차 구현: 로그인 기록, 실시간 현황, 릴리스 관리
 
 - 날짜: 2026-11-20
@@ -29,4 +35,6 @@
 
 - [x] 모노레포로 이전 (2026-11-23)
 
-[작업 기록 목록](../README.md)
+---
+
+[← 작업 기록 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

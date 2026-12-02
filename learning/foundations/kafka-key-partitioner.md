@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # Kafka: 같은 키가 언제나 같은 파티션으로 가는 것은 아니다
 
 - 날짜: 2026-10-26 ~ 2026-10-27 (교육과정 실습)
@@ -51,4 +57,6 @@
 - [ ] Docker로 브로커를 다시 띄워 계산 결과와 실제 파티션 번호가 같은지 확인
 - [ ] 키 없이 보낼 때(sticky partitioner) 배치 단위로 파티션이 정해지는 동작 확인
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

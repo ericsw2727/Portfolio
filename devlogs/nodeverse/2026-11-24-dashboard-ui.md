@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [작업 기록](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/devlogs-nodeverse.svg" width="100%" alt="Devlog · 03 NODEVERSE" />
+</p>
+
 # 관리자 대시보드 디자인 개편
 
 - 날짜: 2026-11-24 ~ 2026-11-26
@@ -28,4 +34,6 @@
 
 - [ ] 서버 CI를 실제 테스트로 확장
 
-[작업 기록 목록](../README.md)
+---
+
+[← 작업 기록 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

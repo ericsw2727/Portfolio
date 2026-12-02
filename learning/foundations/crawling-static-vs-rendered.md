@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # 크롤링: 받은 HTML과 브라우저가 그린 화면은 다르다
 
 - 날짜: 2026-09-08 ~ 2026-09-09 (교육과정 실습)
@@ -61,4 +67,6 @@ Selenium 자체는 이번에 다시 실행하지 않았고, 렌더링 결과는 
 - [ ] `robots.txt`와 요청 간격을 기준으로 수집 범위를 정하는 규칙 정리
 - [ ] 브라우저 없이 JS 페이지가 부르는 데이터 주소(API)를 직접 찾는 방법
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

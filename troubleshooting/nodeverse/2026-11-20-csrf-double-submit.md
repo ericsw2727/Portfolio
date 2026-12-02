@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [문제 해결](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/troubleshooting-nodeverse.svg" width="100%" alt="Troubleshooting · 03 NODEVERSE" />
+</p>
+
 # 로그인 버튼을 두 번 누르면 CSRF 403 화면이 뜸
 
 - 발생일: 2026-11-20
@@ -42,4 +48,6 @@
 
 보안 검사를 끄지 않고, 이미 끝난 동작의 중복 요청만 안전하게 안내하는 방식으로 사용자 경험을 고칠 수 있었습니다.
 
-[문제 해결 목록](../README.md)
+---
+
+[← 문제 해결 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

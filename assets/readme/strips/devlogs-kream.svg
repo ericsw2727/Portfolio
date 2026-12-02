@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-labelledby="title">
+<title id="title">DEVLOG · 02 KREAM</title>
+<rect width="1200" height="88" rx="12" fill="#f4f3ef"/>
+<path d="M818 0h370a12 12 0 0 1 12 12v64a12 12 0 0 1-12 12H818Z" fill="#17282e"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="40" y="42" width="28" height="3" rx="1.5" fill="#b1a2e8"/>
+<text x="84" y="49" fill="#17282e" font-size="15" font-weight="700" letter-spacing="3">DEVLOG</text>
+<circle cx="858" cy="44" r="4" fill="#b1a2e8"/>
+<text x="878" y="49" fill="#b1a2e8" font-size="13">02</text>
+<text x="910" y="50" fill="#f4f3ef" font-size="17" font-weight="500" letter-spacing="2">KREAM</text>
+</g></svg>

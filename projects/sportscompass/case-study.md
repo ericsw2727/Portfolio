@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [Project 01](README.md) &nbsp; / &nbsp; 상세 기록
+
+<p>
+  <img src="../../assets/readme/strips/case-study-sportscompass.svg" width="100%" alt="Case study · Project 01" />
+</p>
+
 # 1차 프로젝트 | 나침 · SportsCompass
 
 **분산된 체육 정보를 정제하고, 자격 준비부터 활동 기관·일자리 탐색까지 연결한 스포츠 커리어 플랫폼**
@@ -112,4 +118,6 @@ flowchart TD
 
 기준 코드: [최종 스냅샷 8b3951c](https://github.com/ericsw2727/MLO_1st_SportsCompass/commit/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f) · 문서 정리일: 2026-11-04
 
-[프로젝트 목록](../README.md) · [포트폴리오](../../README.md)
+---
+
+[← 프로젝트 소개](README.md) &nbsp; · &nbsp; [데이터 처리](data-processing.md) &nbsp; · &nbsp; [프로젝트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

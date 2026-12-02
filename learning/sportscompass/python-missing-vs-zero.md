@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 01 SportsCompass
+
+<p>
+  <img src="../../assets/readme/strips/learning-sportscompass.svg" width="100%" alt="Learning note · 01 SportsCompass" />
+</p>
+
 # 결측값을 0으로 채우면 안 되는 지표
 
 - 날짜: 2026-09-20
@@ -51,4 +57,6 @@ print(sum(r or 0 for r in rates) / len(rates))     # 결측을 0으로 채운 �
 
 - [ ] Pandas의 `mean()`이 `NaN`을 자동으로 빼는 동작과 `fillna(0)` 결과 비교
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [01 SportsCompass 프로젝트](../../projects/sportscompass/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

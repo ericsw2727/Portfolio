@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # MongoDB: 품목을 주문 안에 넣으면, 펼칠 때 조심한다
 
 - 날짜: 2026-10-28 (교육과정 실습)
@@ -59,4 +65,6 @@ PAID 매출을 세 가지 방법으로 구했습니다.
 - [ ] 실습 STEP 13(검증 규칙)·14(인덱스·백업)를 다시 실행해 기록 남기기 — 현재 실습 DB에는 검증 규칙과 `_id` 외 인덱스가 남아 있지 않음
 - [ ] `explain("executionStats")`로 인덱스 전후 조회 문서 수 비교
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

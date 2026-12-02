@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 00 교육과정
+
+<p>
+  <img src="../../assets/readme/strips/learning-foundations.svg" width="100%" alt="Learning note · 00 교육과정" />
+</p>
+
 # Spark: 스키마를 정하고, 중복을 걷고, 격리한다
 
 - 날짜: 2026-10-21 ~ 2026-10-22 (교육과정 실습)
@@ -67,4 +73,6 @@ clean = dedup.filter(~is_bad)
 - [ ] 격리 행을 사유 칸과 함께 Parquet로 따로 저장하고 다시 읽어 건수 대사
 - [ ] 스트리밍에서 `dropDuplicates`가 상태를 얼마나 오래 들고 있는지(워터마크와의 관계) 확인
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)

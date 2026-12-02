@@ -1,3 +1,9 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; [학습 노트](../README.md) &nbsp; / &nbsp; 03 NODEVERSE
+
+<p>
+  <img src="../../assets/readme/strips/learning-nodeverse.svg" width="100%" alt="Learning note · 03 NODEVERSE" />
+</p>
+
 # Kafka acks, 복제, 보관 기간
 
 - 날짜: 2026-11-20
@@ -45,4 +51,6 @@ TOPIC_DLQ      = "nv.dlq.v1"        # 3, 검사에 실패한 원문 보관
 - [ ] 브로커 1대를 멈춘 상태에서 producer 실험 (min ISR 2 / 3 비교)
 - [ ] idempotent producer 설정과 중복 제거의 관계 정리
 
-[학습 기록 목록](../README.md)
+---
+
+[← 학습 노트 목록](../README.md) &nbsp; · &nbsp; [03 NODEVERSE 프로젝트](../../projects/nodeverse/README.md) &nbsp; · &nbsp; [포트폴리오](../../README.md)
