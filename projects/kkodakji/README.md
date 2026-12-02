@@ -8,7 +8,7 @@
 
 **게임 속 학습 행동을 실시간으로 모아, 어느 게임에서 막히는지 관리자 화면으로 보여 줍니다.**
 
-`Python` `Django` `MySQL` `MongoDB` `JavaScript`
+`Python` `Django` `MySQL` `MongoDB` `Kafka` `Spark` `Delta Lake`
 
 [소스 코드 ↗](https://github.com/ericsw2727/MLO_3rd_project_nodeverse) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [게임 플레이 ↗](https://kingdoms1212.itch.io/kkotackji)
 
@@ -18,7 +18,7 @@
 
 | 형태 | 대상 | 나의 담당 |
 |---|---|---|
-| 4인 팀 프로젝트 · 팀장 | 코딩 학습자 · 교육 운영자 | 서버 파트(Django) · 관리자 대시보드 · 게임 회원·업데이트 API · DB 연동 |
+| 4인 팀 프로젝트 · 팀장 | 코딩 학습자 · 교육 운영자 | 서버 파트(Django) · 관리자 대시보드 · 게임 회원·업데이트 API · Kafka·Spark 파이프라인 연동 |
 
 자료구조·알고리즘·SQL을 3D 섬 월드와 미니게임으로 배우는 교육용 게임입니다. 게임(Godot) → 파이프라인(Kafka·Spark) → **서버(Django)** 세 파트 중 마지막 단계인 서버를 맡아, 쌓인 플레이 기록을 운영자가 읽을 수 있는 학습 진단 화면으로 만들었습니다.
 
@@ -58,6 +58,24 @@
 
 <br />
 
+## Kafka · Spark 파이프라인
+
+게임 이벤트는 **수집 API → Kafka → Spark Structured Streaming → Delta Lake → MongoDB** 를 거쳐 관리자 화면에 도착합니다. 파이프라인 파트와 함께 이 흐름을 설계하고, 서버가 결과를 받아 쓰는 끝단을 맡았습니다.
+
+| 단계 | 구성 | 내가 함께 한 일 |
+|---|---|---|
+| 수집 | FastAPI 수집기 → Kafka 브로커 3대, 토픽 5개(복제 3 · 최소 ISR 2 · 보관 7일), `acks=all` 확인 후 202 | 게임·파이프라인·서버가 공유하는 이벤트 규약 정리, 서버 쪽 JSON Schema 작성 |
+| 처리 | Spark Structured Streaming: Bronze(원본) → Silver(검증·중복 제거·insert-only MERGE) → Gold(1분·5분 집계) | 대시보드 지표에 필요한 집계 단위·필드 협의 |
+| 게시 | Gold → MongoDB `rt_*`, Silver → outbox → 원격 MySQL·MongoDB 적재 | 적재 대상을 DB 서버(.167) 한곳으로 모으는 구조 결정, 서버가 읽는 형태(세션·실행·시도·이벤트) 맞춤 |
+| 조회 | 관리자 화면 | `rt_*`로 실시간 현황, `pipeline_learning_events`로 회원별 기록 집계, 조회 인덱스 |
+| 관측 | 관측소(:8011)의 처리 지연·중단 경고 | 경고를 관리자 화면에 중계하는 알림 탭, 후속 조치 요청서 작성 |
+
+<p align="center"><img src="https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/readme/architecture-overview.png" width="760" alt="수집·스트리밍·적재 3단 아키텍처" /></p>
+
+<sub>Spark·Kafka 코드 구현과 처리량·복구 실측(초당 200건, 평시 10~18초 반영)은 파이프라인 파트가 주도했습니다. 자세히: [파이프라인 설명서](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/pipeline/README.md) · [이벤트 규약](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/contracts/README.md)</sub>
+
+<br />
+
 ## 만든 화면
 
 | 전체 현황 | 실시간 현황 |
@@ -74,7 +92,7 @@
 
 ```mermaid
 flowchart LR
-    G["게임 · Godot"] -->|학습 이벤트| P["파이프라인 · Kafka·Spark"]
+    G["게임 · Godot"] -->|학습 이벤트| P["Kafka → Spark → Delta Lake"]
     P -->|적재| DB[("MySQL · MongoDB")]
     G <-->|회원·세이브·업데이트 확인| D["Django 서버"]
     D <-->|회원 저장·기록 조회| DB

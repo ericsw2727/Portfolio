@@ -12,10 +12,11 @@
 |---|---|
 | 주제 | 게임으로 배우는 자료구조·알고리즘·SQL과 플레이 데이터 기반 학습 진단 |
 | 형태 | 4인 팀 프로젝트 · 게임 / 파이프라인 / 서버 3파트 모노레포 |
-| 나의 역할 | 팀장 · 서버 파트(Django 관리자 대시보드, 게임 회원·업데이트 API, DB 연동) |
+| 나의 역할 | 팀장 · 서버 파트(Django 관리자 대시보드, 게임 회원·업데이트 API, DB 연동) · Kafka·Spark 파이프라인 공동 설계·연동 |
 | 기간 | 2026-11-09 ~ 2026-12-01 (서버 커밋 11-09 ~ 11-26) |
 | 주요 기술 | Python · Django 5.2, MySQL, MongoDB(PyMongo), Django Templates · CSS · JavaScript |
-| 팀 기술 | Godot 4.7, Apache Kafka, Spark Structured Streaming, Delta Lake |
+| 파이프라인 | Apache Kafka 3.9, Spark Structured Streaming 3.5, Delta Lake 3.2, FastAPI 수집기 |
+| 게임 | Godot 4.7 |
 
 ## 담당 역할
 
@@ -26,6 +27,7 @@
 | 업데이트 배포 | 릴리스·리소스 팩 등록과 활성화, 업데이트 매니페스트(60초 캐시·ETag), 공개 다운로드 페이지 |
 | 데이터 연동 | MySQL(회원·관리자)과 MongoDB(플레이 기록) 분리, 파이프라인 이벤트와 회원 연결, 조회 인덱스 |
 | 보안·운영 | 관리자 초대 코드 가입, 세션 인증·CSRF, API 키 환경 변수 보관, 404·403·400·500 오류 페이지 |
+| Kafka·Spark 파이프라인 | 이벤트 규약과 서버 쪽 JSON Schema, 적재 대상(DB 서버) 구조 결정, Spark 결과(`rt_*`·학습 이벤트) 조회 연동, 관측소 경고 중계 |
 | 팀 조율 | 파트 간 데이터 책임 결정, 연동 규약, 인수인계 PDF, 결과 보고서, 파이프라인 요청서 |
 
 ## 기술 선택
@@ -63,6 +65,21 @@ flowchart TD
 | `POST /api/game/auth/*` | 회원가입·로그인·계정 찾기·비밀번호 재설정·클라우드 세이브 |
 | `GET /api/game/manifest` | 게임 업데이트 매니페스트 |
 
+## Kafka · Spark 파이프라인
+
+| 단계 | 구성 | 설계 의도 |
+|---|---|---|
+| 수집기 | `POST /v2/events` → 키·스키마 검사 → Kafka `acks=all` 확인 후 202 | 잘못된 입력은 422 + DLQ, Kafka 장애는 503으로 게임이 다시 보냄 |
+| Kafka | 브로커 3대, 토픽 5개, 복제 3 · 최소 ISR 2, 보관 7일 | 브로커 1대가 멈춰도 수집 유지, Spark가 멈춰도 7일 안에 이어서 처리 |
+| Bronze | 5초 트리거, 원문 그대로 append | 원본 보존과 재처리 기준 |
+| Silver | `event_id` 중복 제거(7일 상태), insert-only MERGE, 같은 ID 다른 내용은 격리 | 재전송이 여러 번 와도 결과는 한 번만 반영 |
+| Gold | 1분·5분 창 집계 → MongoDB `rt_*` | 서버는 집계 결과만 읽어 실시간 화면을 3초마다 갱신 |
+| 원격 적재 | Silver → outbox → DB 서버 MySQL·MongoDB | 서버가 읽는 세션·실행·시도·이벤트 형태로 저장 |
+
+서버 쪽에서는 이 결과를 받아 쓰는 끝단을 맡았습니다. 이벤트 규약(서버 JSON Schema)을 정리하고, 적재 대상을 DB 서버 한곳으로 모으는 구조를 정했으며, `rt_*`·`pipeline_learning_events` 조회와 관측소 경고 중계를 구현했습니다. Spark·Kafka 코드 구현과 성능 실측은 파이프라인 파트가 주도했습니다.
+
+![아키텍처 상세](https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/architecture/pipeline-architecture-2026-11-25.png)
+
 ## 중점적으로 다룬 문제
 
 | 문제 | 처리 방식 | 기록 |
@@ -82,6 +99,7 @@ flowchart TD
 | MySQL | 관리자 계정, 게임 회원·로그인 기록, 릴리스 정보 |
 | MongoDB·PyMongo | 세션·문제 실행·시도·행동 이벤트, 파이프라인 `rt_*` 조회 |
 | JavaScript·CSS | 실시간 갱신, 그래프 확대·툴팁, 알림 배지, 라이트/다크 테마 |
+| Kafka·Spark·Delta Lake | 이벤트 수집·스트리밍 처리 구조 공동 설계, Gold `rt_*`·Silver 적재 결과 연동 |
 
 | 산출물 | 근거 |
 |---|---|
