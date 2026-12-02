@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
 <title id="title">NumPy and more 8 class notes</title><desc id="desc">FOUNDATIONS  /  ALL NOTES. RERUN ON 2026-12-02</desc>
-<rect width="1200" height="320" rx="16" fill="#f6f0e3"/>
-<path d="M818 0h366a16 16 0 0 1 16 16v288a16 16 0 0 1-16 16H818Z" fill="#2a251b"/>
+<rect width="1200" height="320" rx="16" fill="#f8f0e2"/>
+<path d="M818 0h366a16 16 0 0 1 16 16v288a16 16 0 0 1-16 16H818Z" fill="#3d2c16"/>
 <circle cx="1120" cy="54" r="4" fill="#d9b44a"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<text x="48" y="49" fill="#77705f" font-size="12" font-weight="600" letter-spacing="3">FOUNDATIONS  /  ALL NOTES</text>
-<text x="44" y="132" fill="#2a251b" font-size="58" font-weight="700" letter-spacing="-2">NumPy and more</text>
-<text x="44" y="199" fill="#2a251b" font-size="58" font-weight="700" letter-spacing="-2">8 class notes</text>
+<text x="48" y="49" fill="#7c6c55" font-size="12" font-weight="600" letter-spacing="3">FOUNDATIONS  /  ALL NOTES</text>
+<text x="44" y="132" fill="#3a2a15" font-size="58" font-weight="700" letter-spacing="-2">NumPy and more</text>
+<text x="44" y="199" fill="#3a2a15" font-size="58" font-weight="700" letter-spacing="-2">8 class notes</text>
 <rect x="48" y="241" width="36" height="3" rx="1.5" fill="#d9b44a"/>
-<text x="99" y="248" fill="#77705f" font-size="14" letter-spacing="1">RERUN ON 2026-12-02</text>
-<text x="859" y="53" fill="#c4b9a2" font-size="11" letter-spacing="3">ALL TOPICS</text>
-<path d="M860 76H1152M860 120H1152M860 164H1152M860 209H1152M860 253H1152" stroke="#4a4131"/>
+<text x="99" y="248" fill="#7c6c55" font-size="14" letter-spacing="1">RERUN ON 2026-12-02</text>
+<text x="859" y="53" fill="#d4c3a3" font-size="11" letter-spacing="3">ALL TOPICS</text>
+<path d="M860 76H1152M860 120H1152M860 164H1152M860 209H1152M860 253H1152" stroke="#5c4729"/>
 <text x="861" y="103" fill="#d9b44a" font-size="11">01</text><text x="897" y="104" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">CRAWLING  ·  NUMPY</text><text x="861" y="147" fill="#d9b44a" font-size="11">02</text><text x="897" y="148" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">PANDAS  ·  SQL</text><text x="861" y="192" fill="#d9b44a" font-size="11">03</text><text x="897" y="193" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">SPARK  ×2</text><text x="861" y="236" fill="#d9b44a" font-size="11">04</text><text x="897" y="237" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">KAFKA  ·  MONGODB</text>
 </g></svg>

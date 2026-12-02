@@ -1,7 +1,7 @@
 [← Portfolio](../README.md) &nbsp; / &nbsp; Devlogs
 
 <p>
-  <img src="../assets/readme/devlogs.svg" width="100%" alt="Devlogs — What I built, and why." />
+  <img src="../assets/readme/devlogs.svg?v=2" width="100%" alt="Devlogs — What I built, and why." />
 </p>
 
 # 작업 기록

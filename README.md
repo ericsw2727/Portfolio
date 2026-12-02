@@ -64,7 +64,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/kream/README.md"><img src="assets/readme/cards/skill-analysis.svg" width="100%" alt="Skills 01 · Data analysis" /></a>
+<a href="projects/kream/README.md"><img src="assets/readme/cards/skill-analysis.svg?v=2" width="100%" alt="Skills 01 · Data analysis" /></a>
 <h3>데이터 처리·분석</h3>
 <p>표기가 다른 값을 맞추고, 건수를 대사하고,<br />분모를 밝혀 지표를 설명합니다.</p>
 <p><strong>SportsCompass · KREAM</strong></p>
@@ -72,7 +72,7 @@
 <p><a href="projects/sportscompass/README.md">01 정제 기준</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">02 정합성 검증</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-storage.svg" width="100%" alt="Skills 02 · Storage" /></a>
+<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-storage.svg?v=2" width="100%" alt="Skills 02 · Storage" /></a>
 <h3>데이터 저장·검증</h3>
 <p>정형 데이터는 테이블로, 형태가 다른 기록은<br />문서로 나눠 담고 조회 패턴에 맞춰 둡니다.</p>
 <p><strong>SportsCompass · KREAM · NODEVERSE</strong></p>
@@ -82,7 +82,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-web.svg" width="100%" alt="Skills 03 · Web service" /></a>
+<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-web.svg?v=2" width="100%" alt="Skills 03 · Web service" /></a>
 <h3>웹 서비스</h3>
 <p>정리한 데이터를 추천·분석 화면과<br />관리자 대시보드로 연결합니다.</p>
 <p><strong>SportsCompass · NODEVERSE</strong></p>
@@ -90,7 +90,7 @@
 <p><a href="projects/sportscompass/README.md">01 분석·추천 화면</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">03 관리자 대시보드</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-pipeline.svg" width="100%" alt="Skills 04 · Pipeline" /></a>
+<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-pipeline.svg?v=2" width="100%" alt="Skills 04 · Pipeline" /></a>
 <h3>데이터 파이프라인</h3>
 <p>게임 이벤트가 수집·집계를 거쳐 화면에 오는<br />흐름에 서버 쪽으로 연동했습니다.</p>
 <p><strong>NODEVERSE · 파이프라인 파트와 협업</strong></p>
@@ -111,7 +111,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/sportscompass/README.md"><img src="assets/readme/cards/learn-sportscompass.svg" width="100%" alt="Foundations to Project 01" /></a>
+<a href="projects/sportscompass/README.md"><img src="assets/readme/cards/learn-sportscompass.svg?v=2" width="100%" alt="Foundations to Project 01" /></a>
 <h3>크롤링</h3>
 <p><strong>→ 01 &nbsp; SportsCompass</strong></p>
 <p>받은 HTML과 브라우저가 그린 화면을 구분하는 크롤링을<br />팀 서비스의 공공데이터 수집 도구에 이었습니다.</p>
@@ -119,7 +119,7 @@
 <p><a href="learning/foundations/crawling-static-vs-rendered.md">크롤링 노트</a> &nbsp;·&nbsp; <a href="projects/sportscompass/README.md">프로젝트 보기 →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="projects/kream/README.md"><img src="assets/readme/cards/learn-kream.svg" width="100%" alt="Foundations to Project 02" /></a>
+<a href="projects/kream/README.md"><img src="assets/readme/cards/learn-kream.svg?v=2" width="100%" alt="Foundations to Project 02" /></a>
 <h3>Pandas · SQL</h3>
 <p><strong>→ 02 &nbsp; KREAM</strong></p>
 <p>격리·건수 대사와 JOIN 뒤 행이 늘어나는 원리를<br />335,000행 대사와 개정 집계에 적용했습니다.</p>
@@ -129,7 +129,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/learn-nodeverse.svg" width="100%" alt="Foundations to Project 03" /></a>
+<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/learn-nodeverse.svg?v=2" width="100%" alt="Foundations to Project 03" /></a>
 <h3>Spark · Kafka · MongoDB</h3>
 <p><strong>→ 03 &nbsp; NODEVERSE</strong></p>
 <p>중복 제거·시간 창·파티션·임베드 문서를<br />파이프라인 연동과 저장 구조에 이었습니다.</p>
@@ -137,7 +137,7 @@
 <p><a href="learning/foundations/spark-schema-dedup-quarantine.md">Spark</a> · <a href="learning/foundations/spark-event-time-window.md">시간 창</a> · <a href="learning/foundations/kafka-key-partitioner.md">Kafka</a> · <a href="learning/foundations/mongodb-embed-unwind.md">MongoDB</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">프로젝트 보기 →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="learning/README.md#00-교육과정"><img src="assets/readme/cards/learn-all.svg" width="100%" alt="All foundation notes" /></a>
+<a href="learning/README.md#00-교육과정"><img src="assets/readme/cards/learn-all.svg?v=2" width="100%" alt="All foundation notes" /></a>
 <h3>NumPy 외 교육과정 노트</h3>
 <p><strong>전체 8건</strong></p>
 <p>NumPy를 포함한 8건을 실습 데이터로 다시 실행해<br />결과와 헷갈렸던 부분을 함께 남겼습니다.</p>
@@ -160,13 +160,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="devlogs/README.md"><img src="assets/readme/devlogs.svg" width="100%" alt="Devlogs" /></a>
+<a href="devlogs/README.md"><img src="assets/readme/devlogs.svg?v=2" width="100%" alt="Devlogs" /></a>
 <h3>작업 기록</h3>
 <p>작업 목표부터 선택 이유, 확인 결과까지<br />한 단위로 남깁니다.</p>
 <p><a href="devlogs/README.md#01-sportscompass">01 · 2건</a> &nbsp; <a href="devlogs/README.md#02-kream">02 · 1건</a> &nbsp; <a href="devlogs/README.md#03-nodeverse">03 · 4건</a> &nbsp; <a href="devlogs/README.md#포트폴리오">포트폴리오 · 1건</a><br /><a href="devlogs/README.md"><strong>작업 기록 보기 →</strong></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="troubleshooting/README.md"><img src="assets/readme/troubleshooting.svg" width="100%" alt="Troubleshooting" /></a>
+<a href="troubleshooting/README.md"><img src="assets/readme/troubleshooting.svg?v=2" width="100%" alt="Troubleshooting" /></a>
 <h3>문제 해결</h3>
 <p>증상 → 원인 → 해결 → 재검증 순서로,<br />원인을 확인한 근거까지 남깁니다.</p>
 <p><a href="troubleshooting/README.md#00-교육과정">00 · 2건</a> &nbsp; <a href="troubleshooting/README.md#01-sportscompass">01 · 2건</a> &nbsp; <a href="troubleshooting/README.md#02-kream">02 · 1건</a> &nbsp; <a href="troubleshooting/README.md#03-nodeverse">03 · 3건</a><br /><a href="troubleshooting/README.md"><strong>문제 해결 보기 →</strong></a></p>
@@ -174,13 +174,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="learning/README.md"><img src="assets/readme/learning.svg" width="100%" alt="Learning notes" /></a>
+<a href="learning/README.md"><img src="assets/readme/learning.svg?v=2" width="100%" alt="Learning notes" /></a>
 <h3>학습 노트</h3>
 <p>교육과정과 프로젝트에서 쓴 개념을<br />직접 실행한 예제와 함께 정리합니다.</p>
 <p><a href="learning/README.md#00-교육과정">00 · 8건</a> &nbsp; <a href="learning/README.md#01-sportscompass">01 · 2건</a> &nbsp; <a href="learning/README.md#02-kream">02 · 1건</a> &nbsp; <a href="learning/README.md#03-nodeverse">03 · 3건</a><br /><a href="learning/README.md"><strong>학습 노트 보기 →</strong></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="templates/README.md"><img src="assets/readme/templates.svg" width="100%" alt="Templates" /></a>
+<a href="templates/README.md"><img src="assets/readme/templates.svg?v=2" width="100%" alt="Templates" /></a>
 <h3>기록 양식</h3>
 <p>모든 기록을 같은 순서로 씁니다.<br />미확인 내용은 확정된 결과처럼 쓰지 않습니다.</p>
 <p>프로젝트 · 작업 기록 · 문제 해결 · 학습<br /><a href="templates/README.md"><strong>양식 보기 →</strong></a></p>

@@ -1,7 +1,7 @@
 [← Portfolio](../README.md) &nbsp; / &nbsp; Learning
 
 <p>
-  <img src="../assets/readme/learning.svg" width="100%" alt="Learning notes — What I learned, where I used it." />
+  <img src="../assets/readme/learning.svg?v=2" width="100%" alt="Learning notes — What I learned, where I used it." />
 </p>
 
 # 학습 노트

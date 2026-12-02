@@ -1,7 +1,7 @@
 [← Portfolio](../README.md) &nbsp; / &nbsp; Templates
 
 <p>
-  <img src="../assets/readme/templates.svg" width="100%" alt="Templates — One format for every record." />
+  <img src="../assets/readme/templates.svg?v=2" width="100%" alt="Templates — One format for every record." />
 </p>
 
 # 기록 양식

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
 <title id="title">What I learned, where I used it.</title><desc id="desc">SUNGWON YOO  /  LEARNING NOTES. CONCEPT   /   EXAMPLE   /   APPLICATION</desc>
-<rect width="1200" height="320" rx="16" fill="#eef0f6"/>
-<path d="M818 0h366a16 16 0 0 1 16 16v288a16 16 0 0 1-16 16H818Z" fill="#1c2137"/>
+<rect width="1200" height="320" rx="16" fill="#edf2fa"/>
+<path d="M818 0h366a16 16 0 0 1 16 16v288a16 16 0 0 1-16 16H818Z" fill="#172d55"/>
 <circle cx="1120" cy="54" r="4" fill="#42b7a5"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<text x="48" y="49" fill="#636a82" font-size="12" font-weight="600" letter-spacing="3">SUNGWON YOO  /  LEARNING NOTES</text>
-<text x="44" y="132" fill="#1c2137" font-size="58" font-weight="700" letter-spacing="-2">What I learned,</text>
-<text x="44" y="199" fill="#1c2137" font-size="58" font-weight="700" letter-spacing="-2">where I used it.</text>
+<text x="48" y="49" fill="#5d6c88" font-size="12" font-weight="600" letter-spacing="3">SUNGWON YOO  /  LEARNING NOTES</text>
+<text x="44" y="132" fill="#172d55" font-size="58" font-weight="700" letter-spacing="-2">What I learned,</text>
+<text x="44" y="199" fill="#172d55" font-size="58" font-weight="700" letter-spacing="-2">where I used it.</text>
 <rect x="48" y="241" width="36" height="3" rx="1.5" fill="#42b7a5"/>
-<text x="99" y="248" fill="#636a82" font-size="14" letter-spacing="1">CONCEPT   /   EXAMPLE   /   APPLICATION</text>
-<text x="859" y="53" fill="#a9afc7" font-size="11" letter-spacing="3">NOTES BY PROJECT</text>
-<path d="M860 76H1152M860 120H1152M860 164H1152M860 209H1152M860 253H1152" stroke="#373e5b"/>
+<text x="99" y="248" fill="#5d6c88" font-size="14" letter-spacing="1">CONCEPT   /   EXAMPLE   /   APPLICATION</text>
+<text x="859" y="53" fill="#a9bbdb" font-size="11" letter-spacing="3">NOTES BY PROJECT</text>
+<path d="M860 76H1152M860 120H1152M860 164H1152M860 209H1152M860 253H1152" stroke="#2f4a7a"/>
 <text x="861" y="103" fill="#d9b44a" font-size="11">00</text><text x="897" y="104" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">FOUNDATIONS</text><text x="861" y="147" fill="#de9b58" font-size="11">01</text><text x="897" y="148" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">SPORTSCOMPASS</text><text x="861" y="192" fill="#b1a2e8" font-size="11">02</text><text x="897" y="193" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">KREAM</text><text x="861" y="236" fill="#5fa8d3" font-size="11">03</text><text x="897" y="237" fill="#f4f3ef" font-size="15" font-weight="500" letter-spacing="2">NODEVERSE</text>
 </g></svg>

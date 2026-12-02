@@ -1,7 +1,7 @@
 [← Portfolio](../README.md) &nbsp; / &nbsp; Troubleshooting
 
 <p>
-  <img src="../assets/readme/troubleshooting.svg" width="100%" alt="Troubleshooting — Find the cause. Prove the fix." />
+  <img src="../assets/readme/troubleshooting.svg?v=2" width="100%" alt="Troubleshooting — Find the cause. Prove the fix." />
 </p>
 
 # 문제 해결
