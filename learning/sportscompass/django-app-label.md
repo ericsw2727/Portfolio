@@ -37,7 +37,7 @@ class SportsAnalyticsConfig(AppConfig):
 
 ## 프로젝트 적용
 
-[SportsCompass analytics/apps.py](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/apps.py) · [문제 해결 기록](../../troubleshooting/2026-09-15-sportscompass-app-rename-migration.md)
+[SportsCompass analytics/apps.py](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/apps.py) · [문제 해결 기록](../../troubleshooting/sportscompass/2026-09-15-app-rename-migration.md)
 
 ## 확인할 내용
 

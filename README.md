@@ -76,12 +76,15 @@
 
 무엇을 했는지와 함께, 왜 그렇게 했는지와 어떻게 확인했는지를 남깁니다.
 
-| 기록 | 내용 | 대표 기록 |
-|---|---|---|
-| [작업 기록](devlogs/README.md) · 8건 | 작업 단위의 목표 · 선택 이유 · 확인 결과 | [서버 파트 1차 구현](devlogs/2026-11-20-nodeverse-server-part.md) |
-| [문제 해결](troubleshooting/README.md) · 6건 | 증상 → 재현 → 원인 → 해결 → 재검증 | [실제 플레이 미집계](troubleshooting/2026-11-20-real-play-not-counted.md) |
-| [학습 노트](learning/README.md) · 6건 | Python · SQL · Django · MongoDB · Kafka · Spark | [최고 유효 개정 고르기](learning/sql/best-valid-revision.md) |
-| [기록 양식](templates/README.md) | 프로젝트 · 작업 · 문제 해결 · 학습 양식 | |
+프로젝트별로 나눠 두었습니다. 숫자를 누르면 해당 기록으로 이동합니다.
+
+| 프로젝트 | 작업 기록 | 문제 해결 | 학습 노트 |
+|---|:---:|:---:|:---:|
+| **01** &nbsp; [SportsCompass](projects/sportscompass/README.md) | [2건](devlogs/README.md#01-sportscompass) | [2건](troubleshooting/README.md#01-sportscompass) | [2건](learning/README.md#01-sportscompass) |
+| **02** &nbsp; [KREAM](projects/kream/README.md) | [1건](devlogs/README.md#02-kream) | [1건](troubleshooting/README.md#02-kream) | [1건](learning/README.md#02-kream) |
+| **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | [4건](devlogs/README.md#03-nodeverse) | [3건](troubleshooting/README.md#03-nodeverse) | [3건](learning/README.md#03-nodeverse) |
+
+<sub>작업 기록: 목표·선택 이유·확인 결과 &nbsp;/&nbsp; 문제 해결: 증상 → 원인 → 해결 → 재검증 &nbsp;/&nbsp; 학습 노트: 프로젝트에서 쓴 개념 정리 &nbsp;/&nbsp; [기록 양식](templates/README.md)</sub>
 
 ---
 

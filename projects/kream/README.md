@@ -97,6 +97,14 @@
 
 </details>
 
+## 이 프로젝트의 기록
+
+| 작업 기록 | 문제 해결 | 학습 노트 |
+|---|---|---|
+| [분석 결과 저장소 정리](../../devlogs/kream/2026-10-16-repo-import.md) | [최대 개정 번호가 오류 행을 고르는 문제](../../troubleshooting/kream/2026-10-15-latest-revision.md) | [SQL · 최고 유효 개정 고르기](../../learning/kream/sql-best-valid-revision.md) |
+
+<br />
+
 ---
 
 [← 이전 프로젝트: SportsCompass](../sportscompass/README.md) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [정제·검증](data-quality.md) &nbsp; · &nbsp; [다음 프로젝트: NODEVERSE →](../nodeverse/README.md)

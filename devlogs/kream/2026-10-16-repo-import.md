@@ -1,7 +1,7 @@
 # KREAM 분석 결과 저장소 정리
 
 - 날짜: 2026-10-15 ~ 2026-10-16
-- 프로젝트: [KREAM](../projects/kream/README.md)
+- 프로젝트: [KREAM](../../projects/kream/README.md)
 - 상태: 완료
 - 관련 커밋: [ba25700 Initial import](https://github.com/ericsw2727/MLO_2nd_project_KREAM/commit/ba2570024e9b8a2d0c107eed0d4b084934864a45)
 
@@ -27,4 +27,4 @@
 
 - [ ] 개인별 담당 범위 확인 후 프로젝트 페이지에 반영
 
-[작업 기록 목록](README.md)
+[작업 기록 목록](../README.md)

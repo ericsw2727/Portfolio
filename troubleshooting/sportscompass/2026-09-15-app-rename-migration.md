@@ -1,7 +1,7 @@
 # 앱 이름을 바꾸면 기존 DB와 마이그레이션이 깨질 위험
 
 - 발생일: 2026-09-15
-- 프로젝트: [SportsCompass](../projects/sportscompass/README.md)
+- 프로젝트: [SportsCompass](../../projects/sportscompass/README.md)
 - 환경·버전: Django, SQLite
 - 상태: 해결
 - 관련 수정 커밋: [efae093](https://github.com/ericsw2727/MLO_1st_SportsCompass/commit/efae093)
@@ -47,6 +47,6 @@ class SportsAnalyticsConfig(AppConfig):
 
 ## 배운 점
 
-이름을 바꾸는 리팩터링도 DB에 남은 식별자를 먼저 확인해야 합니다. 테이블 이름까지 바꾸는 작업은 데이터 이관이 필요한 별도 작업으로 분리했습니다. → [학습 노트: Django 앱 라벨](../learning/django/app-label.md)
+이름을 바꾸는 리팩터링도 DB에 남은 식별자를 먼저 확인해야 합니다. 테이블 이름까지 바꾸는 작업은 데이터 이관이 필요한 별도 작업으로 분리했습니다. → [학습 노트: Django 앱 라벨](../../learning/sportscompass/django-app-label.md)
 
-[문제 해결 목록](README.md)
+[문제 해결 목록](../README.md)

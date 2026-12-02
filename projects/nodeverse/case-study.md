@@ -84,9 +84,9 @@ flowchart TD
 
 | 문제 | 처리 방식 | 기록 |
 |---|---|---|
-| 실제 플레이가 대시보드에 안 나옴 | 파이프라인 이벤트의 기기 ID를 로그인 기록으로 회원과 연결 | [문제 해결](../../troubleshooting/2026-11-20-real-play-not-counted.md) |
-| 같은 실행이 두 번 집계됨 | 파이프라인이 이미 옮긴 실행 ID는 건너뜀, 테스트 추가 | [문제 해결](../../troubleshooting/2026-11-20-real-play-not-counted.md#2차-문제-이중-집계) |
-| 평균 풀이 시간이 "미수집" | 값이 없는 완료 기록은 종료 − 시작으로 보완 | [문제 해결](../../troubleshooting/2026-11-25-empty-solve-time.md) |
+| 실제 플레이가 대시보드에 안 나옴 | 파이프라인 이벤트의 기기 ID를 로그인 기록으로 회원과 연결 | [문제 해결](../../troubleshooting/nodeverse/2026-11-20-real-play-not-counted.md) |
+| 같은 실행이 두 번 집계됨 | 파이프라인이 이미 옮긴 실행 ID는 건너뜀, 테스트 추가 | [문제 해결](../../troubleshooting/nodeverse/2026-11-20-real-play-not-counted.md#2차-문제-이중-집계) |
+| 평균 풀이 시간이 "미수집" | 값이 없는 완료 기록은 종료 − 시작으로 보완 | [문제 해결](../../troubleshooting/nodeverse/2026-11-25-empty-solve-time.md) |
 | 회원 상세·행동 로그 조회가 느림 | 자주 찾는 칸(플레이어·시각·게임·실행 ID)에 인덱스, 점검 명령이 자동 생성 | [커밋](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/22b50e0725500833a9e8691199f53c09ba13d035) |
 | 체험 플레이가 학습 지표에 섞임 | 계정에 연결되지 않은 기록을 게스트로 판별, 회원/게스트 필터 | [서버 설명서](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/README.md) |
 | DB 장애 중 오류 화면도 깨짐 | 500 화면을 다른 파일·컨텍스트 없이 단독 페이지로 구성, `/api/`는 JSON 응답 | [오류 템플릿](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/tree/92a6458613b6857b0256d4c2262da85055423233/server/templates/errors) |

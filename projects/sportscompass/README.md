@@ -86,6 +86,15 @@
 
 </details>
 
+## 이 프로젝트의 기록
+
+| 작업 기록 | 문제 해결 | 학습 노트 |
+|---|---|---|
+| [분석·추천 앱 분리와 데이터 재정제](../../devlogs/sportscompass/2026-09-16-app-split.md) | [앱 이름 변경과 마이그레이션 충돌 위험](../../troubleshooting/sportscompass/2026-09-15-app-rename-migration.md) | [Python · 결측값과 0](../../learning/sportscompass/python-missing-vs-zero.md) |
+| [현황 화면 UI 개편](../../devlogs/sportscompass/2026-09-23-ui-unify.md) | [서비스 DB가 134바이트로 바뀐 사고](../../troubleshooting/sportscompass/2026-09-17-sqlite-lfs-pointer.md) | [Django · 앱 이름과 라벨](../../learning/sportscompass/django-app-label.md) |
+
+<br />
+
 ---
 
 [상세 기록](case-study.md) &nbsp; · &nbsp; [데이터 처리](data-processing.md) &nbsp; · &nbsp; [다음 프로젝트: KREAM →](../kream/README.md)

@@ -38,7 +38,7 @@ db.pipeline_learning_events.create_index([('run_id', 1)])                       
 
 ## 프로젝트 적용
 
-[mongo.py](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/mongo.py) · [실제 플레이 미집계 문제](../../troubleshooting/2026-11-20-real-play-not-counted.md)
+[mongo.py](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/mongo.py) · [실제 플레이 미집계 문제](../../troubleshooting/nodeverse/2026-11-20-real-play-not-counted.md)
 
 ## 확인할 내용
 

@@ -42,13 +42,13 @@
 
 > `player_id(기기 ID) → game_login_history → 회원` &nbsp; `파이프라인 이벤트 → 세션·실행·시도`
 
-[연결 모듈](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/pipeline_events.py) · [문제 해결 기록](../../troubleshooting/2026-11-20-real-play-not-counted.md)
+[연결 모듈](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/pipeline_events.py) · [문제 해결 기록](../../troubleshooting/nodeverse/2026-11-20-real-play-not-counted.md)
 
 ### 02 &nbsp; 두 경로에서 같은 기록을 다르게 계산
 
 연결 후 같은 실행이 두 번 세지고, 파이프라인이 만든 완료 기록은 풀이 시간이 비어 "미수집"으로 나왔습니다. 이미 옮겨진 실행은 건너뛰고, 빈 풀이 시간은 원본 경로와 같은 규칙(종료 − 시작)으로 보완했습니다.
 
-[풀이 시간 보완 코드](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/mongo.py) · [문제 해결 기록](../../troubleshooting/2026-11-25-empty-solve-time.md)
+[풀이 시간 보완 코드](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/mongo.py) · [문제 해결 기록](../../troubleshooting/nodeverse/2026-11-25-empty-solve-time.md)
 
 ### 03 &nbsp; 회원·게스트와 비밀값의 경계
 
@@ -118,6 +118,17 @@ flowchart LR
 - 로컬·LAN 실행 기준이며, HTTPS와 외부 배포는 다루지 않았습니다.
 
 </details>
+
+## 이 프로젝트의 기록
+
+| 작업 기록 | 문제 해결 | 학습 노트 |
+|---|---|---|
+| [서버 파트 1차 구현](../../devlogs/nodeverse/2026-11-20-server-part.md) | [실제 플레이가 집계되지 않음](../../troubleshooting/nodeverse/2026-11-20-real-play-not-counted.md) | [MongoDB · 복합 인덱스](../../learning/nodeverse/mongodb-indexes.md) |
+| [팀 모노레포 이전과 운영 기능 보강](../../devlogs/nodeverse/2026-11-23-monorepo.md) | [로그인 두 번 누르면 CSRF 403](../../troubleshooting/nodeverse/2026-11-20-csrf-double-submit.md) | [Kafka · acks, 복제, 보관](../../learning/nodeverse/kafka-acks-isr-retention.md) |
+| [관리자 대시보드 디자인 개편](../../devlogs/nodeverse/2026-11-24-dashboard-ui.md) | [평균 풀이 시간 미수집](../../troubleshooting/nodeverse/2026-11-25-empty-solve-time.md) | [Spark · Bronze·Silver·Gold](../../learning/nodeverse/spark-bronze-silver-gold.md) |
+| [포트폴리오 정리](../../devlogs/nodeverse/2026-12-02-portfolio.md) | | |
+
+<br />
 
 ---
 

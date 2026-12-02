@@ -1,7 +1,7 @@
 # 로그인 버튼을 두 번 누르면 CSRF 403 화면이 뜸
 
 - 발생일: 2026-11-20
-- 프로젝트: [NODEVERSE](../projects/nodeverse/README.md)
+- 프로젝트: [NODEVERSE](../../projects/nodeverse/README.md)
 - 환경·버전: Django 5.2
 - 상태: 해결
 - 관련 수정 커밋: [9605edd](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/9605edd1a67c7e0ade0bf87a96389d26e1844c7c)
@@ -42,4 +42,4 @@
 
 보안 검사를 끄지 않고, 이미 끝난 동작의 중복 요청만 안전하게 안내하는 방식으로 사용자 경험을 고칠 수 있었습니다.
 
-[문제 해결 목록](README.md)
+[문제 해결 목록](../README.md)

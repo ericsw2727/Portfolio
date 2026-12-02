@@ -1,7 +1,7 @@
 # 관리자 대시보드 디자인 개편
 
 - 날짜: 2026-11-24 ~ 2026-11-26
-- 프로젝트: [NODEVERSE](../projects/nodeverse/README.md)
+- 프로젝트: [NODEVERSE](../../projects/nodeverse/README.md)
 - 상태: 완료
 - 관련 커밋: [소스 코드 server/static](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/tree/92a6458613b6857b0256d4c2262da85055423233/server/static)
 
@@ -28,4 +28,4 @@
 
 - [ ] 서버 CI를 실제 테스트로 확장
 
-[작업 기록 목록](README.md)
+[작업 기록 목록](../README.md)

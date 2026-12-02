@@ -45,7 +45,7 @@ print(sum(r or 0 for r in rates) / len(rates))     # 결측을 0으로 채운 �
 
 ## 프로젝트 적용
 
-[SportsCompass 데이터 정제와 분석 기준](../../projects/sportscompass/data-processing.md#4-신청률의-결측과-집계-방식) · NODEVERSE에서는 같은 원칙으로 빈 풀이 시간을 0이 아닌 시작~종료 시각으로 보완했습니다 → [문제 해결](../../troubleshooting/2026-11-25-empty-solve-time.md)
+[SportsCompass 데이터 정제와 분석 기준](../../projects/sportscompass/data-processing.md#4-신청률의-결측과-집계-방식) · NODEVERSE에서는 같은 원칙으로 빈 풀이 시간을 0이 아닌 시작~종료 시각으로 보완했습니다 → [문제 해결](../../troubleshooting/nodeverse/2026-11-25-empty-solve-time.md)
 
 ## 확인할 내용
 

@@ -52,7 +52,7 @@ SELECT inspection_id, revision, result FROM ranked WHERE rn = 1;
 
 ## 프로젝트 적용
 
-[KREAM 정제·검증](../../projects/kream/data-quality.md) · [문제 해결 기록](../../troubleshooting/2026-10-15-kream-latest-revision.md)
+[KREAM 정제·검증](../../projects/kream/data-quality.md) · [문제 해결 기록](../../troubleshooting/kream/2026-10-15-latest-revision.md)
 
 ## 확인할 내용
 

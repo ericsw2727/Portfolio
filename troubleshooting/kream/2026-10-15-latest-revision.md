@@ -1,7 +1,7 @@
 # 가장 큰 개정 번호를 고르면 오류 행이 정상으로 채택됨
 
 - 발생일: 2026-10 (정제 규칙 설계 단계)
-- 프로젝트: [KREAM](../projects/kream/README.md) · 팀 공동 처리
+- 프로젝트: [KREAM](../../projects/kream/README.md) · 팀 공동 처리
 - 환경·버전: MySQL, Pandas
 - 상태: 해결
 - 관련 근거: [정제 정책](https://github.com/ericsw2727/MLO_2nd_project_KREAM/blob/ba2570024e9b8a2d0c107eed0d4b084934864a45/docs/PROCESSING_RULES.md) · [검증 설명](https://github.com/ericsw2727/MLO_2nd_project_KREAM/blob/ba2570024e9b8a2d0c107eed0d4b084934864a45/docs/VERIFICATION.md)
@@ -35,6 +35,6 @@
 
 ## 배운 점
 
-"최신"과 "유효"는 다른 조건입니다. 선택 규칙을 먼저 정하고, 선택되지 않은 행이 어디로 갔는지까지 대사해야 결과를 설명할 수 있습니다. → [학습 노트: 최고 유효 개정 고르기](../learning/sql/best-valid-revision.md)
+"최신"과 "유효"는 다른 조건입니다. 선택 규칙을 먼저 정하고, 선택되지 않은 행이 어디로 갔는지까지 대사해야 결과를 설명할 수 있습니다. → [학습 노트: 최고 유효 개정 고르기](../../learning/kream/sql-best-valid-revision.md)
 
-[문제 해결 목록](README.md)
+[문제 해결 목록](../README.md)

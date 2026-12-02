@@ -1,7 +1,7 @@
 # 평균 풀이 시간이 "미수집"으로 표시됨
 
 - 발생일: 2026-11-25
-- 프로젝트: [NODEVERSE](../projects/nodeverse/README.md)
+- 프로젝트: [NODEVERSE](../../projects/nodeverse/README.md)
 - 환경·버전: Django 5.2, MongoDB 7.0
 - 상태: 해결
 - 관련 수정 커밋: [a3d99e1](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/a3d99e1e64e25d2cb15eb7dd4ba900cdbb7683b6)
@@ -41,4 +41,4 @@
 
 빈 값을 0으로 채우거나 화면에서 숨기지 않고, **다른 경로와 같은 규칙**으로 보완해야 두 경로의 숫자가 일치합니다. 게임이 일시정지를 보내지 않으므로 보완 값에는 쉬는 시간이 포함된다는 한계도 코드 주석에 남겼습니다.
 
-[문제 해결 목록](README.md)
+[문제 해결 목록](../README.md)
