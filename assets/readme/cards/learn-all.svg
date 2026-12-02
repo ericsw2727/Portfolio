@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Eight notes, rerun and checked.</title><desc id="desc">FOUNDATIONS  /  ALL NOTES. RERUN ON 2026-12-02</desc>
+<title id="title">NumPy and more 8 class notes</title><desc id="desc">FOUNDATIONS  /  ALL NOTES. RERUN ON 2026-12-02</desc>
 <rect width="1200" height="320" rx="16" fill="#f4f3ef"/>
 <path d="M818 0h366a16 16 0 0 1 16 16v288a16 16 0 0 1-16 16H818Z" fill="#17282e"/>
 <circle cx="1120" cy="54" r="4" fill="#d9b44a"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="48" y="49" fill="#657276" font-size="12" font-weight="600" letter-spacing="3">FOUNDATIONS  /  ALL NOTES</text>
-<text x="44" y="132" fill="#17282e" font-size="58" font-weight="700" letter-spacing="-2">Eight notes,</text>
-<text x="44" y="199" fill="#17282e" font-size="58" font-weight="700" letter-spacing="-2">rerun and checked.</text>
+<text x="44" y="132" fill="#17282e" font-size="58" font-weight="700" letter-spacing="-2">NumPy and more</text>
+<text x="44" y="199" fill="#17282e" font-size="58" font-weight="700" letter-spacing="-2">8 class notes</text>
 <rect x="48" y="241" width="36" height="3" rx="1.5" fill="#d9b44a"/>
 <text x="99" y="248" fill="#657276" font-size="14" letter-spacing="1">RERUN ON 2026-12-02</text>
 <text x="859" y="53" fill="#a7b6bb" font-size="11" letter-spacing="3">ALL TOPICS</text>

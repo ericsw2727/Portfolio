@@ -112,14 +112,16 @@
 <tr>
 <td width="50%" valign="top">
 <a href="projects/sportscompass/README.md"><img src="assets/readme/cards/learn-sportscompass.svg" width="100%" alt="Foundations to Project 01" /></a>
-<h3>→ 01 &nbsp; SportsCompass</h3>
+<h3>크롤링</h3>
+<p><strong>→ 01 &nbsp; SportsCompass</strong></p>
 <p>받은 HTML과 브라우저가 그린 화면을 구분하는 크롤링을<br />팀 서비스의 공공데이터 수집 도구에 이었습니다.</p>
 <p><code>requests</code> <code>BeautifulSoup</code></p>
 <p><a href="learning/foundations/crawling-static-vs-rendered.md">크롤링 노트</a> &nbsp;·&nbsp; <a href="projects/sportscompass/README.md">프로젝트 보기 →</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="projects/kream/README.md"><img src="assets/readme/cards/learn-kream.svg" width="100%" alt="Foundations to Project 02" /></a>
-<h3>→ 02 &nbsp; KREAM</h3>
+<h3>Pandas · SQL</h3>
+<p><strong>→ 02 &nbsp; KREAM</strong></p>
 <p>격리·건수 대사와 JOIN 뒤 행이 늘어나는 원리를<br />335,000행 대사와 개정 집계에 적용했습니다.</p>
 <p><code>Pandas</code> <code>SQL</code></p>
 <p><a href="learning/foundations/pandas-quarantine-reconcile.md">Pandas 노트</a> &nbsp;·&nbsp; <a href="learning/foundations/sql-join-count-inflation.md">SQL 노트</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">프로젝트 보기 →</a></p>
@@ -128,14 +130,16 @@
 <tr>
 <td width="50%" valign="top">
 <a href="projects/nodeverse/README.md"><img src="assets/readme/cards/learn-nodeverse.svg" width="100%" alt="Foundations to Project 03" /></a>
-<h3>→ 03 &nbsp; NODEVERSE</h3>
+<h3>Spark · Kafka · MongoDB</h3>
+<p><strong>→ 03 &nbsp; NODEVERSE</strong></p>
 <p>중복 제거·시간 창·파티션·임베드 문서를<br />파이프라인 연동과 저장 구조에 이었습니다.</p>
 <p><code>Spark</code> <code>Kafka</code> <code>MongoDB</code></p>
 <p><a href="learning/foundations/spark-schema-dedup-quarantine.md">Spark</a> · <a href="learning/foundations/spark-event-time-window.md">시간 창</a> · <a href="learning/foundations/kafka-key-partitioner.md">Kafka</a> · <a href="learning/foundations/mongodb-embed-unwind.md">MongoDB</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">프로젝트 보기 →</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="learning/README.md#00-교육과정"><img src="assets/readme/cards/learn-all.svg" width="100%" alt="All foundation notes" /></a>
-<h3>교육과정 노트 전체</h3>
+<h3>NumPy 외 교육과정 노트</h3>
+<p><strong>전체 8건</strong></p>
 <p>NumPy를 포함한 8건을 실습 데이터로 다시 실행해<br />결과와 헷갈렸던 부분을 함께 남겼습니다.</p>
 <p><code>NumPy</code> <code>Pandas</code> <code>SQL</code> <code>Spark</code> <code>Kafka</code> <code>MongoDB</code></p>
 <p><a href="learning/README.md#00-교육과정"><strong>노트 8건 보기 →</strong></a></p>
