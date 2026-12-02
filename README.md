@@ -74,9 +74,14 @@
 
 ## 기록
 
-[작업 기록](devlogs/README.md) &nbsp; / &nbsp; [문제 해결](troubleshooting/README.md) &nbsp; / &nbsp; [학습 노트](learning/README.md) &nbsp; / &nbsp; [기록 양식](templates/README.md)
-
 무엇을 했는지와 함께, 왜 그렇게 했는지와 어떻게 확인했는지를 남깁니다.
+
+| 기록 | 내용 | 대표 기록 |
+|---|---|---|
+| [작업 기록](devlogs/README.md) · 8건 | 작업 단위의 목표 · 선택 이유 · 확인 결과 | [서버 파트 1차 구현](devlogs/2026-11-20-nodeverse-server-part.md) |
+| [문제 해결](troubleshooting/README.md) · 6건 | 증상 → 재현 → 원인 → 해결 → 재검증 | [실제 플레이 미집계](troubleshooting/2026-11-20-real-play-not-counted.md) |
+| [학습 노트](learning/README.md) · 6건 | Python · SQL · Django · MongoDB · Kafka · Spark | [최고 유효 개정 고르기](learning/sql/best-valid-revision.md) |
+| [기록 양식](templates/README.md) | 프로젝트 · 작업 · 문제 해결 · 학습 양식 | |
 
 ---
 
