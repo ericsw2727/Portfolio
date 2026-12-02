@@ -10,7 +10,7 @@
 
 `Python` `Django` `Pandas` `SQLite` `PostgreSQL`
 
-[소스 코드 ↗](https://github.com/ericsw2727/MLO_1st_project_SportsCompass) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [데이터 처리](data-processing.md)
+[소스 코드 ↗](https://github.com/ericsw2727/MLO_1st_SportsCompass) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [데이터 처리](data-processing.md)
 
 <br />
 
@@ -32,7 +32,7 @@
 
 > `서울특별시 → 서울` &nbsp; `성인수영 초급 월수금 → 수영`
 
-[정규화 코드](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/normalizers.py) · [프로그램 정리](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/program_cleanup.py)
+[정규화 코드](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/normalizers.py) · [프로그램 정리](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/program_cleanup.py)
 
 ### 02 &nbsp; 전체 데이터와 분석 대상 구분
 
@@ -44,7 +44,7 @@
 
 자격 취득·프로그램·기관 현황과 신청률을 비교하는 분석 기능을 다뤘습니다. 계산할 수 없는 신청률은 데이터 부족으로 구분하고, 지표가 의미하는 범위를 함께 설명했습니다.
 
-[분석 서비스 코드](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/analytics.py)
+[분석 서비스 코드](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/analytics.py)
 
 <br />
 
@@ -79,7 +79,7 @@
 <details>
 <summary><strong>검증 범위와 현재 제약</strong></summary>
 
-- 저장소에는 원본 보존·복수 종목 제외·반복 정제 등을 확인하는 [테스트 코드](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/tests/test_program_cleanup.py)가 있습니다.
+- 저장소에는 원본 보존·복수 종목 제외·반복 정제 등을 확인하는 [테스트 코드](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/tests/test_program_cleanup.py)가 있습니다.
 - 이번 문서 정리는 코드 검토 기준이며, 서비스 실행과 테스트 통과 여부를 새로 확인하지 않았습니다.
 - 자격 취득 건수는 현재 활동하는 지도자 수와 다르며, 프로그램 수와 신청률은 실제 채용 수요를 직접 입증하지 않습니다.
 - 멘토링은 출시 예정 화면이고, 대타 지원의 실제 자격 확인은 모의 구현입니다.

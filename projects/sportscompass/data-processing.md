@@ -1,6 +1,6 @@
 # 데이터 정제와 분석 기준
 
-[프로젝트 소개](README.md) · [검토한 코드 스냅샷](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/commit/c82193858d6144a326675aeee22b77fa48643f42)
+[프로젝트 소개](README.md) · [검토한 코드 스냅샷](https://github.com/ericsw2727/MLO_1st_SportsCompass/commit/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f)
 
 이 문서는 나침의 데이터 정제·분석 관련 코드를 읽고 정리한 구현 설명입니다. 실제 오류를 재현·해결한 이력이나 이번에 수행한 테스트 결과와는 구분합니다.
 
@@ -16,7 +16,7 @@
 
 동일 문자열 정리와 서비스 목적에 따른 상위 분류를 구분합니다. 기준 종목 연결은 운영 중인 규칙과 자격 데이터의 종목 목록에 따라 결정됩니다.
 
-근거: [normalizers.py](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/normalizers.py), [ProgramCleaner](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/program_cleanup.py), [정제 예시 테스트](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/tests/test_program_cleanup.py).
+근거: [normalizers.py](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/normalizers.py), [ProgramCleaner](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/program_cleanup.py), [정제 예시 테스트](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/tests/test_program_cleanup.py).
 
 ## 2. 모호한 종목은 자동 확정하지 않기
 
@@ -31,7 +31,7 @@
 
 문맥 후보의 점수가 8점 이내로 비슷하거나 근거가 약하면 검토 대상으로 남깁니다. 이 점수는 규칙 기반 신뢰 점수이며, 통계적으로 검증한 정확도나 확률이 아닙니다.
 
-근거: [SportMatcher.match](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/sport_matching.py).
+근거: [SportMatcher.match](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/sport_matching.py).
 
 ## 3. 기준일과 운영 상태 분리
 
@@ -47,7 +47,7 @@
 
 수상스키·스키처럼 이름이 겹치는 경우 긴 표현부터 비교하여 중복 식별을 줄입니다. 원본 프로그램을 보존하고 별도 정제 결과에 운영 상태, 분석 가능 여부, 적용 규칙과 근거를 남깁니다.
 
-근거: [ProgramCleaner](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/program_cleanup.py).
+근거: [ProgramCleaner](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/program_cleanup.py).
 
 ## 4. 신청률의 결측과 집계 방식
 
@@ -61,7 +61,7 @@
 
 요약 평균과 종목별 비율은 계산 방식이 다르므로 같은 의미로 비교하지 않아야 합니다. 정원이 없다는 이유로 신청률을 0%로 바꾸면 실제 수요가 낮은 항목과 구분할 수 없습니다.
 
-근거: [application_rate·summary·sport_analysis](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/analytics.py).
+근거: [application_rate·summary·sport_analysis](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/analytics.py).
 
 ## 5. 저장소에 있는 검증 사례
 
@@ -75,7 +75,7 @@
 | 비교 지표 | 분석 가능 프로그램만 집계하고 자격 합계 유지 |
 | 분모 0 | 프로그램이 없으면 비교 비율을 비워 안전하게 처리 |
 
-근거: [test_program_cleanup.py](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/tests/test_program_cleanup.py). 테스트 코드 존재를 확인했으며 이번 문서 작성 중 실행하지 않았습니다.
+근거: [test_program_cleanup.py](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/tests/test_program_cleanup.py). 테스트 코드 존재를 확인했으며 이번 문서 작성 중 실행하지 않았습니다.
 
 ## 6. 해석할 때 지킬 기준
 

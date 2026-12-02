@@ -30,7 +30,7 @@
 <p>공공데이터를 활용해 자격 준비와<br />스포츠 활동 기회를 연결한 커리어 플랫폼.</p>
 <p><strong>공공데이터 정제 · 분석 · 문서/UI 개선</strong></p>
 <p><code>Python</code> <code>Django</code> <code>SQL</code></p>
-<p><a href="projects/sportscompass/README.md"><strong>프로젝트 보기 →</strong></a> &nbsp; <a href="https://github.com/ericsw2727/MLO_1st_project_SportsCompass">Code ↗</a></p>
+<p><a href="projects/sportscompass/README.md"><strong>프로젝트 보기 →</strong></a> &nbsp; <a href="https://github.com/ericsw2727/MLO_1st_SportsCompass">Code ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="projects/kream/README.md"><img src="assets/readme/kream.svg" width="100%" alt="02 · KREAM" /></a>

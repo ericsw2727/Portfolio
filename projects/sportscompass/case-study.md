@@ -2,7 +2,7 @@
 
 **분산된 체육 정보를 정제하고, 자격 준비부터 활동 기관·일자리 탐색까지 연결한 스포츠 커리어 플랫폼**
 
-[소스 코드](https://github.com/ericsw2727/MLO_1st_project_SportsCompass) · [팀 프로젝트 README](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/README.md) · [데이터 처리 상세](data-processing.md)
+[소스 코드](https://github.com/ericsw2727/MLO_1st_SportsCompass) · [팀 프로젝트 README](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/README.md) · [데이터 처리 상세](data-processing.md)
 
 ## 프로젝트 요약
 
@@ -21,9 +21,9 @@
 
 | 담당 영역 | 정리 내용 | 관련 구현 |
 |---|---|---|
-| 공공데이터 정제 | 지역·종목 표현 통일, 프로그램명 정리, 분석 가능 여부와 제외 사유 구분 | [정규화](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/normalizers.py), [프로그램 정리](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/program_cleanup.py) |
-| 분석 기능 | 자격 취득·프로그램·기관 집계와 신청률 계산, 종목별 현황 비교 | [분석 서비스](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/services/analytics.py), [분석 화면](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/views.py) |
-| 문서·UI 개선 | 서비스 기능과 데이터 처리 기준을 문서화하고 분석 화면의 정보 전달 개선에 참여 | [팀 문서](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/README.md), [분석 템플릿](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/tree/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/templates/analytics) |
+| 공공데이터 정제 | 지역·종목 표현 통일, 프로그램명 정리, 분석 가능 여부와 제외 사유 구분 | [정규화](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/normalizers.py), [프로그램 정리](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/program_cleanup.py) |
+| 분석 기능 | 자격 취득·프로그램·기관 집계와 신청률 계산, 종목별 현황 비교 | [분석 서비스](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/services/analytics.py), [분석 화면](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/views.py) |
+| 문서·UI 개선 | 서비스 기능과 데이터 처리 기준을 문서화하고 분석 화면의 정보 전달 개선에 참여 | [팀 문서](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/README.md), [분석 템플릿](https://github.com/ericsw2727/MLO_1st_SportsCompass/tree/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/templates/analytics) |
 
 ## 해결하려던 문제와 접근
 
@@ -67,7 +67,7 @@
 | 외부 연동 | requests, BeautifulSoup, Gemini, Kakao Maps | 수집, AI 교재 추천, 기관 위치 표시 |
 | 운영·검증 | APScheduler, Gunicorn, WhiteNoise, Django TestCase | 정기 갱신, 서버·정적 파일 제공, 기능 검증 |
 
-기술 목록은 팀 서비스 전체 기준입니다. 의존성은 [requirements.txt](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/requirements.txt)에서 확인할 수 있습니다.
+기술 목록은 팀 서비스 전체 기준입니다. 의존성은 [requirements.txt](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/requirements.txt)에서 확인할 수 있습니다.
 
 ## 데이터 처리 흐름
 
@@ -98,7 +98,7 @@ flowchart TD
 
 ## 검증 근거와 한계
 
-저장소에는 원본 보존, 프로그램명 정리, 복수 종목 제외, 운영 상태 판정, 반복 정제 시 중복 방지 등을 확인하는 [정제 테스트](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/blob/c82193858d6144a326675aeee22b77fa48643f42/main/analytics/tests/test_program_cleanup.py)가 있습니다. 이번 작업은 README와 코드 검토로 문서를 정리한 것이며, 서비스를 실행하거나 테스트 통과 여부를 새로 확인하지는 않았습니다.
+저장소에는 원본 보존, 프로그램명 정리, 복수 종목 제외, 운영 상태 판정, 반복 정제 시 중복 방지 등을 확인하는 [정제 테스트](https://github.com/ericsw2727/MLO_1st_SportsCompass/blob/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f/main/analytics/tests/test_program_cleanup.py)가 있습니다. 이번 작업은 README와 코드 검토로 문서를 정리한 것이며, 서비스를 실행하거나 테스트 통과 여부를 새로 확인하지는 않았습니다.
 
 실제 이용자 수, 응답 속도 개선율, 추천 정확도 등 측정 근거가 없는 성과 수치는 기재하지 않았습니다. 신청률과 프로그램·자격 건수는 탐색을 돕는 지표이며, 실제 채용 수요나 인력 부족을 직접 입증하지 않습니다.
 
@@ -110,6 +110,6 @@ flowchart TD
 
 ---
 
-기준 코드: [최종 스냅샷 c821938](https://github.com/ericsw2727/MLO_1st_project_SportsCompass/commit/c82193858d6144a326675aeee22b77fa48643f42) · 문서 정리일: 2026-11-04
+기준 코드: [최종 스냅샷 8b3951c](https://github.com/ericsw2727/MLO_1st_SportsCompass/commit/8b3951c4dbe164bf7e7c6902ef63c1ab86ac647f) · 문서 정리일: 2026-11-04
 
 [프로젝트 목록](../README.md) · [포트폴리오](../../README.md)
