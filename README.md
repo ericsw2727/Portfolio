@@ -12,6 +12,7 @@
 <p align="center">
   <a href="#프로젝트">Projects</a> &nbsp;·&nbsp;
   <a href="#기술과관심">Skills</a> &nbsp;·&nbsp;
+  <a href="#학습에서프로젝트로">Learning</a> &nbsp;·&nbsp;
   <a href="#기록">Notes</a> &nbsp;·&nbsp;
   <a href="https://github.com/ericsw2727">GitHub ↗</a>
 </p>
@@ -70,6 +71,25 @@
 
 <br />
 
+<a id="학습에서프로젝트로"></a>
+
+## 학습에서 프로젝트로
+
+교육과정 실습에서 작은 데이터로 익힌 원리를, 다음 프로젝트에서 실제 규모의 데이터에 적용했습니다.
+
+| 시기 | 교육과정에서 익힌 것 | | 적용한 프로젝트 | 프로젝트에서 |
+|---|---|:---:|---|---|
+| 2026-09 | [크롤링 · 받은 HTML과 렌더링 화면 구분](learning/foundations/crawling-static-vs-rendered.md) | → | **01** &nbsp; [SportsCompass](projects/sportscompass/README.md) | 팀 서비스의 공공데이터 수집 도구(requests·BeautifulSoup) |
+| 2026-10 | [Pandas · 지우지 않고 격리, 건수 대사](learning/foundations/pandas-quarantine-reconcile.md) | → | **02** &nbsp; [KREAM](projects/kream/README.md) | 335,000행을 정상·격리·보관으로 대사, Pandas 독립 검산 |
+| 2026-10 | [SQL · JOIN 뒤 행 늘어남과 COUNT](learning/foundations/sql-join-count-inflation.md) | → | **02** &nbsp; [KREAM](projects/kream/README.md) | 검수 ID마다 최고 유효 개정 한 행만 남긴 뒤 집계 |
+| 2026-10 | [Spark · 이벤트 ID 중복 제거와 격리](learning/foundations/spark-schema-dedup-quarantine.md) | → | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | Silver 단계 `event_id` 중복 제거·충돌 격리 구조 연동 |
+| 2026-10 | [Spark · 이벤트 시간 창](learning/foundations/spark-event-time-window.md) | → | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | Gold 1분·5분 창 집계를 관리자 화면에 연결 |
+| 2026-10 | [Kafka · 키와 파티션, 컨슈머 그룹](learning/foundations/kafka-key-partitioner.md) | → | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | 이벤트 규약 정리와 파이프라인 협의 |
+
+<sub>교육과정 실습 예제는 2026-12-02에 다시 실행해 노트에 결과를 남겼습니다. NODEVERSE의 Kafka·Spark 구현은 파이프라인 파트가 주도했으며, 표의 오른쪽은 제가 맡은 연동 범위입니다.</sub>
+
+<br />
+
 <a id="기록"></a>
 
 ## 기록
@@ -80,6 +100,7 @@
 
 | 프로젝트 | 작업 기록 | 문제 해결 | 학습 노트 |
 |---|:---:|:---:|:---:|
+| **00** &nbsp; [교육과정](learning/README.md#00-교육과정) | — | [2건](troubleshooting/README.md#00-교육과정) | [6건](learning/README.md#00-교육과정) |
 | **01** &nbsp; [SportsCompass](projects/sportscompass/README.md) | [2건](devlogs/README.md#01-sportscompass) | [2건](troubleshooting/README.md#01-sportscompass) | [2건](learning/README.md#01-sportscompass) |
 | **02** &nbsp; [KREAM](projects/kream/README.md) | [1건](devlogs/README.md#02-kream) | [1건](troubleshooting/README.md#02-kream) | [1건](learning/README.md#02-kream) |
 | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | [4건](devlogs/README.md#03-nodeverse) | [3건](troubleshooting/README.md#03-nodeverse) | [3건](learning/README.md#03-nodeverse) |

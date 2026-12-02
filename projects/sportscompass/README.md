@@ -93,6 +93,8 @@
 | [분석·추천 앱 분리와 데이터 재정제](../../devlogs/sportscompass/2026-09-16-app-split.md) | [앱 이름 변경과 마이그레이션 충돌 위험](../../troubleshooting/sportscompass/2026-09-15-app-rename-migration.md) | [Python · 결측값과 0](../../learning/sportscompass/python-missing-vs-zero.md) |
 | [현황 화면 UI 개편](../../devlogs/sportscompass/2026-09-23-ui-unify.md) | [서비스 DB가 134바이트로 바뀐 사고](../../troubleshooting/sportscompass/2026-09-17-sqlite-lfs-pointer.md) | [Django · 앱 이름과 라벨](../../learning/sportscompass/django-app-label.md) |
 
+**바탕이 된 교육과정 학습** &nbsp; [크롤링 · 받은 HTML과 브라우저가 그린 화면](../../learning/foundations/crawling-static-vs-rendered.md)
+
 <br />
 
 ---

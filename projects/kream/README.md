@@ -103,6 +103,8 @@
 |---|---|---|
 | [분석 결과 저장소 정리](../../devlogs/kream/2026-10-16-repo-import.md) | [최대 개정 번호가 오류 행을 고르는 문제](../../troubleshooting/kream/2026-10-15-latest-revision.md) | [SQL · 최고 유효 개정 고르기](../../learning/kream/sql-best-valid-revision.md) |
 
+**바탕이 된 교육과정 학습** &nbsp; [Pandas · 지우지 말고 나누고, 건수로 맞춘다](../../learning/foundations/pandas-quarantine-reconcile.md) &nbsp;·&nbsp; [SQL · JOIN 뒤에 숫자가 부풀어 오르는 이유](../../learning/foundations/sql-join-count-inflation.md)
+
 <br />
 
 ---
