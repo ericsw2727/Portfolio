@@ -1,0 +1,106 @@
+[← Portfolio](../../README.md) &nbsp; / &nbsp; Project 03
+
+<p>
+  <img src="../../assets/readme/kkodakji.svg" width="100%" alt="KKODAKJI — Play data. Live insight." />
+</p>
+
+# 코딱지 · Learning Observatory
+
+**게임 속 학습 행동을 실시간으로 모아, 어느 게임에서 막히는지 관리자 화면으로 보여 줍니다.**
+
+`Python` `Django` `MySQL` `MongoDB` `JavaScript`
+
+[소스 코드 ↗](https://github.com/ericsw2727/MLO_3rd_project_nodeverse) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [게임 플레이 ↗](https://kingdoms1212.itch.io/kkotackji)
+
+<br />
+
+## 한눈에 보기
+
+| 형태 | 대상 | 나의 담당 |
+|---|---|---|
+| 4인 팀 프로젝트 · 팀장 | 코딩 학습자 · 교육 운영자 | 서버 파트(Django) · 관리자 대시보드 · 게임 회원·업데이트 API · DB 연동 |
+
+자료구조·알고리즘·SQL을 3D 섬 월드와 미니게임으로 배우는 교육용 게임입니다. 게임(Godot) → 파이프라인(Kafka·Spark) → **서버(Django)** 세 파트 중 마지막 단계인 서버를 맡아, 쌓인 플레이 기록을 운영자가 읽을 수 있는 학습 진단 화면으로 만들었습니다.
+
+<br />
+
+## 핵심 결과
+
+| 관리자 화면 | 게임용 API | 내 커밋 | 기간 |
+|---:|---:|---:|---:|
+| **8개 탭** | **회원 5종 + 업데이트** | **29개** | **11.09 ~ 11.26** |
+
+<sub>관리자 화면: 전체 현황 · 게임 분석 · 플레이어 · 행동 로그 · 실시간 현황 · 알림 현황 · 게임 다운로드 · 릴리스 관리. 커밋은 팀 저장소의 `server/` 기록 기준입니다.</sub>
+
+<br />
+
+## 내가 다룬 문제
+
+### 01 &nbsp; 실제 플레이가 화면에 보이지 않음
+
+게임 기록은 파이프라인 컬렉션 `pipeline_learning_events`에만 쌓이는데, 대시보드는 예전 컬렉션만 읽고 있었습니다. 게임이 보내는 기기 ID를 로그인 기록으로 회원과 연결하는 모듈을 만들어 행동 로그·전체 현황·회원 상세가 실제 플레이를 집계하게 했습니다.
+
+> `player_id(기기 ID) → game_login_history → 회원` &nbsp; `파이프라인 이벤트 → 세션·실행·시도`
+
+[연결 모듈](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/pipeline_events.py) · [문제 해결 기록](../../troubleshooting/2026-11-20-real-play-not-counted.md)
+
+### 02 &nbsp; 두 경로에서 같은 기록을 다르게 계산
+
+연결 후 같은 실행이 두 번 세지고, 파이프라인이 만든 완료 기록은 풀이 시간이 비어 "미수집"으로 나왔습니다. 이미 옮겨진 실행은 건너뛰고, 빈 풀이 시간은 원본 경로와 같은 규칙(종료 − 시작)으로 보완했습니다.
+
+[풀이 시간 보완 코드](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/mongo.py) · [문제 해결 기록](../../troubleshooting/2026-11-25-empty-solve-time.md)
+
+### 03 &nbsp; 회원·게스트와 비밀값의 경계
+
+가입 계정에 연결되지 않은 플레이는 게스트로 판별해 학습 지표에서 나눠 볼 수 있게 했습니다. 서버 간 API 키는 환경 변수에만 두고, 공개 페이지의 외부 AI 호출은 비밀키 노출을 막기 위해 껐습니다.
+
+[회원 API](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/game_auth_api.py) · [서버 설명서](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/README.md)
+
+<br />
+
+## 만든 화면
+
+| 전체 현황 | 실시간 현황 |
+|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/readme/dashboard-overview.jpg" width="400" alt="관리자 전체 현황" /> | <img src="https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/readme/dashboard-live.jpg" width="400" alt="실시간 현황" /> |
+| **행동 로그** | **DB 구성** |
+| <img src="https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/readme/dashboard-events.jpg" width="400" alt="행동 로그 탐색" /> | <img src="https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/readme/server-db-structure.png" width="400" alt="MySQL·MongoDB 구성" /> |
+
+<sub>대시보드 화면은 로컬에서 합성 데모 데이터로 띄운 모습입니다. DB 구성 그림은 2026-11-09 초기 설계안입니다.</sub>
+
+<br />
+
+## 서버가 맡은 흐름
+
+```mermaid
+flowchart LR
+    G["게임 · Godot"] -->|학습 이벤트| P["파이프라인 · Kafka·Spark"]
+    P -->|적재| DB[("MySQL · MongoDB")]
+    G <-->|회원·세이브·업데이트 확인| D["Django 서버"]
+    D <-->|회원 저장·기록 조회| DB
+    D --> A["관리자 대시보드"]
+```
+
+게임은 DB에 직접 쓰지 않습니다. 학습 로그는 파이프라인으로만 들어오고, Django는 회원·세이브·업데이트 요청만 직접 받습니다. 실시간 화면은 파이프라인이 집계를 마친 MongoDB `rt_*` 컬렉션만 읽습니다.
+
+<br />
+
+## 이 프로젝트에서 배운 것
+
+여러 파트가 같은 데이터를 다루면 **누가 어디에 쓰고 누가 어디서 읽는지**를 먼저 정해야 합니다. 같은 기록이 두 경로로 들어오면 값과 계산 규칙을 한쪽에 맞추지 않는 한 화면 숫자가 어긋난다는 것을 직접 겪었습니다.
+
+다음 단계는 서버 CI를 실제 테스트로 확장하고, 예전 스키마를 `contracts/` 단일 기준으로 정리하는 것입니다.
+
+<details>
+<summary><strong>검증 범위와 현재 제약</strong></summary>
+
+- 저장소에는 서버 테스트([tests.py](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/tests.py), [test_server_part.py](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/telemetry/test_server_part.py))가 있습니다. 이번 문서 정리는 커밋 기록과 코드 기준이며, 테스트를 새로 실행하지 않았습니다.
+- 파이프라인 처리량(초당 200건)·장애 복구 수치는 파이프라인 파트의 결과이며 개인 성과로 표시하지 않습니다.
+- 대시보드 캡처에는 팀원이 이후 보완한 학습 지표(오답률·재시작·다시 하기)도 함께 보입니다.
+- 로컬·LAN 실행 기준이며, HTTPS와 외부 배포는 다루지 않았습니다.
+
+</details>
+
+---
+
+[상세 기록](case-study.md) &nbsp; · &nbsp; [← 이전 프로젝트: KREAM](../kream/README.md)

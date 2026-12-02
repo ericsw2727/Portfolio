@@ -41,6 +41,17 @@
 <p><a href="projects/kream/README.md"><strong>프로젝트 보기 →</strong></a> &nbsp; <a href="https://github.com/ericsw2727/MLO_2nd_project_KREAM">Code ↗</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="projects/kkodakji/README.md"><img src="assets/readme/kkodakji.svg" width="100%" alt="03 · 코딱지" /></a>
+<h3>코딱지 · Learning Observatory</h3>
+<p>게임 플레이 기록을 실시간으로 모아<br />학습 진단 화면으로 연결한 교육용 게임.</p>
+<p><strong>팀장 · Django 관리자 서버 · MySQL/MongoDB 연동</strong></p>
+<p><code>Django</code> <code>MySQL</code> <code>MongoDB</code></p>
+<p><a href="projects/kkodakji/README.md"><strong>프로젝트 보기 →</strong></a> &nbsp; <a href="https://github.com/ericsw2727/MLO_3rd_project_nodeverse">Code ↗</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 <br />
@@ -52,10 +63,10 @@
 | 분야 | 프로젝트에서 사용한 기술 |
 |---|---|
 | 데이터 처리·분석 | Python · SQL · Pandas · Matplotlib |
-| 데이터 저장·검증 | MySQL · SQLite · PostgreSQL |
+| 데이터 저장·검증 | MySQL · MongoDB · SQLite · PostgreSQL |
 | 웹 서비스 | Django · HTML · CSS · JavaScript |
 
-**학습 중** &nbsp; Spark · Kafka · MongoDB
+**학습 중** &nbsp; Spark · Kafka (3차 프로젝트에서 파이프라인 파트와 연동)
 
 <br />
 

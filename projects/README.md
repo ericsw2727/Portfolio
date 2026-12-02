@@ -2,7 +2,7 @@
 
 # Selected projects
 
-데이터를 서비스와 의사결정으로 연결한 두 가지 프로젝트.
+데이터를 서비스와 의사결정으로 연결한 세 가지 프로젝트.
 
 <br />
 
@@ -23,6 +23,16 @@
 레거시 검수 기록을 표준화하고 검증 가능한 운영 분석으로 확장했습니다.
 
 `MySQL` `Pandas` `Matplotlib` &nbsp; [프로젝트 보기 →](kream/README.md)
+
+<br />
+
+<a href="kkodakji/README.md"><img src="../assets/readme/kkodakji.svg" width="100%" alt="03 · 코딱지" /></a>
+
+### 03 &nbsp; 코딱지 · Learning Observatory
+
+게임 플레이 기록을 실시간 파이프라인과 연결해 관리자 학습 진단 화면으로 만들었습니다.
+
+`Django` `MySQL` `MongoDB` &nbsp; [프로젝트 보기 →](kkodakji/README.md)
 
 ---
 

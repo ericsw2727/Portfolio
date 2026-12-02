@@ -99,4 +99,4 @@
 
 ---
 
-[← 이전 프로젝트: SportsCompass](../sportscompass/README.md) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [정제·검증](data-quality.md)
+[← 이전 프로젝트: SportsCompass](../sportscompass/README.md) &nbsp; · &nbsp; [상세 기록](case-study.md) &nbsp; · &nbsp; [정제·검증](data-quality.md) &nbsp; · &nbsp; [다음 프로젝트: 코딱지 →](../kkodakji/README.md)
