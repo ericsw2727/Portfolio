@@ -32,7 +32,7 @@
 
 게임 플레이 기록을 실시간 파이프라인과 연결해 관리자 학습 진단 화면으로 만들었습니다.
 
-`Django` `MongoDB` `Kafka` `Spark` &nbsp; [프로젝트 보기 →](nodeverse/README.md)
+`Django` `MySQL` `MongoDB` `Kafka` `Spark` &nbsp; [프로젝트 보기 →](nodeverse/README.md)
 
 ---
 
