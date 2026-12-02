@@ -26,13 +26,13 @@
 
 <br />
 
-<a href="kkodakji/README.md"><img src="../assets/readme/kkodakji.svg" width="100%" alt="03 · 코딱지" /></a>
+<a href="nodeverse/README.md"><img src="../assets/readme/nodeverse.svg" width="100%" alt="03 · NODEVERSE" /></a>
 
-### 03 &nbsp; 코딱지 · Learning Observatory
+### 03 &nbsp; NODEVERSE · Learning Observatory
 
 게임 플레이 기록을 실시간 파이프라인과 연결해 관리자 학습 진단 화면으로 만들었습니다.
 
-`Django` `MongoDB` `Kafka` `Spark` &nbsp; [프로젝트 보기 →](kkodakji/README.md)
+`Django` `MongoDB` `Kafka` `Spark` &nbsp; [프로젝트 보기 →](nodeverse/README.md)
 
 ---
 

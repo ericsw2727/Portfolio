@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Play data. Live insight.</title><desc id="desc">PROJECT 03  /  KKODAKJI. DJANGO, MYSQL, MONGODB</desc>
+<title id="title">Play data. Live insight.</title><desc id="desc">PROJECT 03  /  NODEVERSE. DJANGO, MYSQL, MONGODB</desc>
 <rect width="1200" height="320" rx="16" fill="#f4f3ef"/>
 <path d="M818 0h366a16 16 0 0 1 16 16v288a16 16 0 0 1-16 16H818Z" fill="#17282e"/>
 <circle cx="1120" cy="54" r="4" fill="#5fa8d3"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<text x="48" y="49" fill="#657276" font-size="12" font-weight="600" letter-spacing="3">PROJECT 03  /  KKODAKJI</text>
+<text x="48" y="49" fill="#657276" font-size="12" font-weight="600" letter-spacing="3">PROJECT 03  /  NODEVERSE</text>
 <text x="44" y="132" fill="#17282e" font-size="58" font-weight="700" letter-spacing="-2">Play data.</text>
 <text x="44" y="199" fill="#17282e" font-size="58" font-weight="700" letter-spacing="-2">Live insight.</text>
 <rect x="48" y="241" width="36" height="3" rx="1.5" fill="#5fa8d3"/>

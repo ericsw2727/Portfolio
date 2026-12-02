@@ -1,7 +1,7 @@
 # 실제 게임 플레이가 관리자 화면에 집계되지 않음
 
 - 발생일: 2026-11-20
-- 프로젝트: [코딱지](../projects/kkodakji/README.md)
+- 프로젝트: [NODEVERSE](../projects/nodeverse/README.md)
 - 환경·버전: Django 5.2, MongoDB 7.0, 로컬·LAN 실행
 - 상태: 해결
 - 관련 수정 커밋: [285a5ab](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/285a5ab0458638413e3933fdf4d724b44fe761f1) · [09c86f7](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/09c86f790eb8f45af698c1686581e23aed8b9767)

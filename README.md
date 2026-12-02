@@ -43,12 +43,12 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/kkodakji/README.md"><img src="assets/readme/kkodakji.svg" width="100%" alt="03 · 코딱지" /></a>
-<h3>코딱지 · Learning Observatory</h3>
+<a href="projects/nodeverse/README.md"><img src="assets/readme/nodeverse.svg" width="100%" alt="03 · NODEVERSE" /></a>
+<h3>NODEVERSE · Learning Observatory</h3>
 <p>게임 플레이 기록을 실시간으로 모아<br />학습 진단 화면으로 연결한 교육용 게임.</p>
 <p><strong>팀장 · Django 관리자 서버 · Kafka·Spark 파이프라인 연동</strong></p>
 <p><code>Django</code> <code>MongoDB</code> <code>Kafka</code> <code>Spark</code></p>
-<p><a href="projects/kkodakji/README.md"><strong>프로젝트 보기 →</strong></a> &nbsp; <a href="https://github.com/ericsw2727/MLO_3rd_project_nodeverse">Code ↗</a></p>
+<p><a href="projects/nodeverse/README.md"><strong>프로젝트 보기 →</strong></a> &nbsp; <a href="https://github.com/ericsw2727/MLO_3rd_project_nodeverse">Code ↗</a></p>
 </td>
 <td width="50%" valign="top"></td>
 </tr>

@@ -1,10 +1,10 @@
 [← Portfolio](../../README.md) &nbsp; / &nbsp; Project 03
 
 <p>
-  <img src="../../assets/readme/kkodakji.svg" width="100%" alt="KKODAKJI — Play data. Live insight." />
+  <img src="../../assets/readme/nodeverse.svg" width="100%" alt="NODEVERSE — Play data. Live insight." />
 </p>
 
-# 코딱지 · Learning Observatory
+# NODEVERSE · Learning Observatory
 
 **게임 속 학습 행동을 실시간으로 모아, 어느 게임에서 막히는지 관리자 화면으로 보여 줍니다.**
 

@@ -1,7 +1,7 @@
 # 평균 풀이 시간이 "미수집"으로 표시됨
 
 - 발생일: 2026-11-25
-- 프로젝트: [코딱지](../projects/kkodakji/README.md)
+- 프로젝트: [NODEVERSE](../projects/nodeverse/README.md)
 - 환경·버전: Django 5.2, MongoDB 7.0
 - 상태: 해결
 - 관련 수정 커밋: [a3d99e1](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/a3d99e1e64e25d2cb15eb7dd4ba900cdbb7683b6)

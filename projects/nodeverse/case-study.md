@@ -1,10 +1,10 @@
-# 3차 프로젝트 | 코딱지 · Learning Observatory
+# 3차 프로젝트 | NODEVERSE · Learning Observatory
 
 **게임 플레이 기록을 실시간 파이프라인으로 모으고, 관리자 화면에서 학습 진단으로 보여 주는 교육용 게임 플랫폼**
 
 [프로젝트 저장소](https://github.com/ericsw2727/MLO_3rd_project_nodeverse) · [서버 설명서](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/server/README.md) · [팀 README](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/blob/92a6458613b6857b0256d4c2262da85055423233/README.md#프로젝트-전체-팀)
 
-![코딱지 키 아트](https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/readme/kkodakji-keyart.jpg)
+![NODEVERSE 아키텍처: 수집부터 관리자 화면까지](https://raw.githubusercontent.com/ericsw2727/MLO_3rd_project_nodeverse/92a6458613b6857b0256d4c2262da85055423233/docs/readme/architecture-overview.png)
 
 ## 프로젝트 개요
 

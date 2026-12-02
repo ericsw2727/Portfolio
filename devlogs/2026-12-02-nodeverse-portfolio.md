@@ -1,7 +1,7 @@
-# 3차 프로젝트 코딱지 포트폴리오 정리
+# 3차 프로젝트 NODEVERSE 포트폴리오 정리
 
 - 날짜: 2026-12-02
-- 프로젝트: [코딱지](../projects/kkodakji/README.md)
+- 프로젝트: [NODEVERSE](../projects/nodeverse/README.md)
 - 상태: 완료
 - 관련 커밋: [소스 스냅샷 92a6458](https://github.com/ericsw2727/MLO_3rd_project_nodeverse/commit/92a6458613b6857b0256d4c2262da85055423233)
 
