@@ -46,6 +46,8 @@ LIMIT 3;
 | `orders`에서 `SUM(total_amt)` | 9,662,500원 |
 | `order_item`과 JOIN한 뒤 `SUM(o.total_amt)` | **22,798,000원** (2.4배) |
 
+같은 주문 데이터를 MongoDB에 담고 `$unwind`로 품목을 펼쳐도 매출이 똑같이 22,798,000원으로 부풀었습니다 → [MongoDB 노트](mongodb-embed-unwind.md)
+
 JOIN 종류에 따라 행 수가 달라지는 것도 같은 원리입니다.
 
 | 쿼리 | 결과 |

@@ -85,6 +85,7 @@
 | 2026-10 | [Spark · 이벤트 ID 중복 제거와 격리](learning/foundations/spark-schema-dedup-quarantine.md) | → | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | Silver 단계 `event_id` 중복 제거·충돌 격리 구조 연동 |
 | 2026-10 | [Spark · 이벤트 시간 창](learning/foundations/spark-event-time-window.md) | → | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | Gold 1분·5분 창 집계를 관리자 화면에 연결 |
 | 2026-10 | [Kafka · 키와 파티션, 컨슈머 그룹](learning/foundations/kafka-key-partitioner.md) | → | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | 이벤트 규약 정리와 파이프라인 협의 |
+| 2026-10 | [MongoDB · 임베드 문서와 `$unwind`](learning/foundations/mongodb-embed-unwind.md) | → | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | 회원은 MySQL, 게임마다 필드가 다른 플레이 기록은 MongoDB로 나눈 저장 구조 |
 
 <sub>교육과정 실습 예제는 2026-12-02에 다시 실행해 노트에 결과를 남겼습니다. NODEVERSE의 Kafka·Spark 구현은 파이프라인 파트가 주도했으며, 표의 오른쪽은 제가 맡은 연동 범위입니다.</sub>
 
@@ -100,7 +101,7 @@
 
 | 프로젝트 | 작업 기록 | 문제 해결 | 학습 노트 |
 |---|:---:|:---:|:---:|
-| **00** &nbsp; [교육과정](learning/README.md#00-교육과정) | — | [2건](troubleshooting/README.md#00-교육과정) | [6건](learning/README.md#00-교육과정) |
+| **00** &nbsp; [교육과정](learning/README.md#00-교육과정) | — | [2건](troubleshooting/README.md#00-교육과정) | [8건](learning/README.md#00-교육과정) |
 | **01** &nbsp; [SportsCompass](projects/sportscompass/README.md) | [2건](devlogs/README.md#01-sportscompass) | [2건](troubleshooting/README.md#01-sportscompass) | [2건](learning/README.md#01-sportscompass) |
 | **02** &nbsp; [KREAM](projects/kream/README.md) | [1건](devlogs/README.md#02-kream) | [1건](troubleshooting/README.md#02-kream) | [1건](learning/README.md#02-kream) |
 | **03** &nbsp; [NODEVERSE](projects/nodeverse/README.md) | [4건](devlogs/README.md#03-nodeverse) | [3건](troubleshooting/README.md#03-nodeverse) | [3건](learning/README.md#03-nodeverse) |

@@ -128,7 +128,7 @@ flowchart LR
 | [관리자 대시보드 디자인 개편](../../devlogs/nodeverse/2026-11-24-dashboard-ui.md) | [평균 풀이 시간 미수집](../../troubleshooting/nodeverse/2026-11-25-empty-solve-time.md) | [Spark · Bronze·Silver·Gold](../../learning/nodeverse/spark-bronze-silver-gold.md) |
 | [포트폴리오 정리](../../devlogs/nodeverse/2026-12-02-portfolio.md) | | |
 
-**바탕이 된 교육과정 학습** &nbsp; [Spark · 중복 제거와 격리](../../learning/foundations/spark-schema-dedup-quarantine.md) &nbsp;·&nbsp; [Spark · 이벤트 시간 창](../../learning/foundations/spark-event-time-window.md) &nbsp;·&nbsp; [Kafka · 키와 파티션](../../learning/foundations/kafka-key-partitioner.md)
+**바탕이 된 교육과정 학습** &nbsp; [Spark · 중복 제거와 격리](../../learning/foundations/spark-schema-dedup-quarantine.md) &nbsp;·&nbsp; [Spark · 이벤트 시간 창](../../learning/foundations/spark-event-time-window.md) &nbsp;·&nbsp; [Kafka · 키와 파티션](../../learning/foundations/kafka-key-partitioner.md) &nbsp;·&nbsp; [MongoDB · 임베드 문서와 $unwind](../../learning/foundations/mongodb-embed-unwind.md)
 
 <br />
 
