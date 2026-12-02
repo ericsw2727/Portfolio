@@ -2,7 +2,18 @@
 
 오류 메시지뿐 아니라 재현 조건과 원인을 확인한 근거를 기록합니다. 프로젝트별 폴더로 나눠 두었습니다.
 
-[01 SportsCompass](#01-sportscompass) &nbsp;·&nbsp; [02 KREAM](#02-kream) &nbsp;·&nbsp; [03 NODEVERSE](#03-nodeverse)
+[00 교육과정](#00-교육과정) &nbsp;·&nbsp; [01 SportsCompass](#01-sportscompass) &nbsp;·&nbsp; [02 KREAM](#02-kream) &nbsp;·&nbsp; [03 NODEVERSE](#03-nodeverse)
+
+<br />
+
+## 00 교육과정
+
+`troubleshooting/foundations/` · 교육과정 실습을 복습하며 다시 실행해 확인한 문제입니다.
+
+| 날짜 | 문제 | 분야 |
+|---|---|---|
+| 2026-12-02 | [깨진 줄을 버리라고 했는데 count()가 줄지 않음](foundations/2026-12-02-dropmalformed-count.md) | Spark · 데이터 검증 |
+| 2026-12-02 | [정상에도 격리에도 없는 줄이 생김 (NULL 함정)](foundations/2026-12-02-null-row-vanishes.md) | Spark · SQL |
 
 <br />
 
