@@ -87,8 +87,6 @@
 </tr>
 </table>
 
-<sub>교육과정 노트 8건 전체는 [학습 노트](learning/README.md#00-교육과정)에 있습니다. NODEVERSE의 Kafka·Spark 구현은 파이프라인 파트가 주도했고, 저는 서버 쪽 연동을 맡았습니다.</sub>
-
 <br />
 
 <a id="기록"></a>
