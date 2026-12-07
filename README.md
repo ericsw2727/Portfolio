@@ -8,8 +8,7 @@
 
 <p align="center">
   <a href="#프로젝트">Projects</a> &nbsp;·&nbsp;
-  <a href="#기술과관심">Skills</a> &nbsp;·&nbsp;
-  <a href="#학습에서프로젝트로">Learning</a> &nbsp;·&nbsp;
+  <a href="#기술과학습">Skills</a> &nbsp;·&nbsp;
   <a href="#기록">Notes</a> &nbsp;·&nbsp;
   <a href="https://github.com/ericsw2727">GitHub ↗</a>
 </p>
@@ -54,23 +53,25 @@
 
 <br />
 
-<a id="기술과관심"></a>
+<a id="기술과학습"></a>
 
-## 기술과 관심
+## 기술과 학습
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="projects/kream/README.md"><img src="assets/readme/cards/skill-analysis.svg?v=2" width="100%" alt="Skills 01 · Data analysis" /></a>
-<h3>데이터 처리·분석</h3>
-<p><code>Python</code> <code>SQL</code> <code>Pandas</code> <code>Matplotlib</code></p>
-<p><a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">KREAM</a></p>
+<h3>데이터 수집·분석</h3>
+<p><code>Python</code> <code>SQL</code> <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code></p>
+<p><strong>프로젝트</strong> &nbsp; <a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">KREAM</a></p>
+<p><strong>교육과정 노트</strong> &nbsp; <a href="learning/foundations/crawling-static-vs-rendered.md">크롤링</a> &nbsp;·&nbsp; <a href="learning/foundations/numpy-vectorize-mask.md">NumPy</a> &nbsp;·&nbsp; <a href="learning/foundations/pandas-quarantine-reconcile.md">Pandas</a> &nbsp;·&nbsp; <a href="learning/foundations/sql-join-count-inflation.md">SQL</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-storage.svg?v=2" width="100%" alt="Skills 02 · Storage" /></a>
 <h3>데이터 저장·검증</h3>
 <p><code>MySQL</code> <code>MongoDB</code> <code>SQLite</code> <code>PostgreSQL</code></p>
-<p><a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">KREAM</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">NODEVERSE</a></p>
+<p><strong>프로젝트</strong> &nbsp; <a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">KREAM</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">NODEVERSE</a></p>
+<p><strong>교육과정 노트</strong> &nbsp; <a href="learning/foundations/mongodb-embed-unwind.md">MongoDB</a></p>
 </td>
 </tr>
 <tr>
@@ -78,55 +79,19 @@
 <a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-web.svg?v=2" width="100%" alt="Skills 03 · Web service" /></a>
 <h3>웹 서비스</h3>
 <p><code>Django</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-<p><a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">NODEVERSE</a></p>
+<p><strong>프로젝트</strong> &nbsp; <a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">NODEVERSE</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="projects/nodeverse/README.md#kafka--spark-파이프라인"><img src="assets/readme/cards/skill-pipeline.svg?v=2" width="100%" alt="Skills 04 · Pipeline" /></a>
 <h3>데이터 파이프라인</h3>
 <p><code>Kafka</code> <code>Spark Streaming</code> <code>Delta Lake</code></p>
-<p><a href="projects/nodeverse/README.md#kafka--spark-파이프라인">NODEVERSE · 서버 쪽 연동</a></p>
+<p><strong>프로젝트</strong> &nbsp; <a href="projects/nodeverse/README.md#kafka--spark-파이프라인">NODEVERSE · 서버 쪽 연동</a></p>
+<p><strong>교육과정 노트</strong> &nbsp; <a href="learning/foundations/spark-schema-dedup-quarantine.md">Spark 중복 제거</a> &nbsp;·&nbsp; <a href="learning/foundations/spark-event-time-window.md">시간 창</a> &nbsp;·&nbsp; <a href="learning/foundations/kafka-key-partitioner.md">Kafka</a></p>
 </td>
 </tr>
 </table>
 
-<br />
-
-<a id="학습에서프로젝트로"></a>
-
-## 학습에서 프로젝트로
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="learning/foundations/crawling-static-vs-rendered.md"><img src="assets/readme/cards/learn-sportscompass.svg?v=2" width="100%" alt="Crawling to Project 01" /></a>
-<h3>크롤링</h3>
-<p>→ <strong>01 SportsCompass</strong> &nbsp; 공공데이터 수집 도구</p>
-<p><a href="learning/foundations/crawling-static-vs-rendered.md">노트</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="learning/foundations/pandas-quarantine-reconcile.md"><img src="assets/readme/cards/learn-kream.svg?v=2" width="100%" alt="Pandas · SQL to Project 02" /></a>
-<h3>Pandas · SQL</h3>
-<p>→ <strong>02 KREAM</strong> &nbsp; 335,000행 대사 · 개정 집계</p>
-<p><a href="learning/foundations/pandas-quarantine-reconcile.md">Pandas 노트</a> &nbsp;·&nbsp; <a href="learning/foundations/sql-join-count-inflation.md">SQL 노트</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="learning/foundations/spark-schema-dedup-quarantine.md"><img src="assets/readme/cards/learn-nodeverse.svg?v=2" width="100%" alt="Spark · Kafka · MongoDB to Project 03" /></a>
-<h3>Spark · Kafka · MongoDB</h3>
-<p>→ <strong>03 NODEVERSE</strong> &nbsp; 파이프라인 연동 · 저장 구조</p>
-<p><a href="learning/foundations/spark-schema-dedup-quarantine.md">Spark</a> &nbsp;·&nbsp; <a href="learning/foundations/spark-event-time-window.md">시간 창</a> &nbsp;·&nbsp; <a href="learning/foundations/kafka-key-partitioner.md">Kafka</a> &nbsp;·&nbsp; <a href="learning/foundations/mongodb-embed-unwind.md">MongoDB</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="learning/README.md#00-교육과정"><img src="assets/readme/cards/learn-all.svg?v=2" width="100%" alt="All foundation notes" /></a>
-<h3>교육과정 노트 전체</h3>
-<p>NumPy 포함 8건 · 예제 재실행 결과 수록</p>
-<p><a href="learning/README.md#00-교육과정"><strong>노트 보기 →</strong></a></p>
-</td>
-</tr>
-</table>
-
-<sub>NODEVERSE의 Kafka·Spark 구현은 파이프라인 파트가 주도했고, 저는 서버 쪽 연동을 맡았습니다.</sub>
+<sub>교육과정 노트 8건 전체는 [학습 노트](learning/README.md#00-교육과정)에 있습니다. NODEVERSE의 Kafka·Spark 구현은 파이프라인 파트가 주도했고, 저는 서버 쪽 연동을 맡았습니다.</sub>
 
 <br />
 
