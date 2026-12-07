@@ -60,32 +60,28 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/kream/README.md"><img src="assets/readme/cards/skill-analysis.svg?v=2" width="100%" alt="Skills 01 · Data analysis" /></a>
+<img src="assets/readme/cards/skill-analysis.svg?v=2" width="100%" alt="Skills 01 · Data analysis" />
 <h3>데이터 수집·분석</h3>
 <p><code>Python</code> <code>SQL</code> <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code></p>
-<p><strong>프로젝트</strong> &nbsp; <a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">KREAM</a></p>
 <p><strong>교육과정 노트</strong> &nbsp; <a href="learning/foundations/crawling-static-vs-rendered.md">크롤링</a> &nbsp;·&nbsp; <a href="learning/foundations/numpy-vectorize-mask.md">NumPy</a> &nbsp;·&nbsp; <a href="learning/foundations/pandas-quarantine-reconcile.md">Pandas</a> &nbsp;·&nbsp; <a href="learning/foundations/sql-join-count-inflation.md">SQL</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-storage.svg?v=2" width="100%" alt="Skills 02 · Storage" /></a>
+<img src="assets/readme/cards/skill-storage.svg?v=2" width="100%" alt="Skills 02 · Storage" />
 <h3>데이터 저장·검증</h3>
 <p><code>MySQL</code> <code>MongoDB</code> <code>SQLite</code> <code>PostgreSQL</code></p>
-<p><strong>프로젝트</strong> &nbsp; <a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/kream/README.md">KREAM</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">NODEVERSE</a></p>
 <p><strong>교육과정 노트</strong> &nbsp; <a href="learning/foundations/mongodb-embed-unwind.md">MongoDB</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="projects/nodeverse/README.md"><img src="assets/readme/cards/skill-web.svg?v=2" width="100%" alt="Skills 03 · Web service" /></a>
+<img src="assets/readme/cards/skill-web.svg?v=2" width="100%" alt="Skills 03 · Web service" />
 <h3>웹 서비스</h3>
 <p><code>Django</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-<p><strong>프로젝트</strong> &nbsp; <a href="projects/sportscompass/README.md">SportsCompass</a> &nbsp;·&nbsp; <a href="projects/nodeverse/README.md">NODEVERSE</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="projects/nodeverse/README.md#kafka--spark-파이프라인"><img src="assets/readme/cards/skill-pipeline.svg?v=2" width="100%" alt="Skills 04 · Pipeline" /></a>
+<img src="assets/readme/cards/skill-pipeline.svg?v=2" width="100%" alt="Skills 04 · Pipeline" />
 <h3>데이터 파이프라인</h3>
 <p><code>Kafka</code> <code>Spark Streaming</code> <code>Delta Lake</code></p>
-<p><strong>프로젝트</strong> &nbsp; <a href="projects/nodeverse/README.md#kafka--spark-파이프라인">NODEVERSE · 서버 쪽 연동</a></p>
 <p><strong>교육과정 노트</strong> &nbsp; <a href="learning/foundations/spark-schema-dedup-quarantine.md">Spark 중복 제거</a> &nbsp;·&nbsp; <a href="learning/foundations/spark-event-time-window.md">시간 창</a> &nbsp;·&nbsp; <a href="learning/foundations/kafka-key-partitioner.md">Kafka</a></p>
 </td>
 </tr>
