@@ -140,13 +140,13 @@
 <a href="devlogs/README.md"><img src="assets/readme/devlogs.svg?v=2" width="100%" alt="Devlogs" /></a>
 <h3>작업 기록</h3>
 <p>목표 · 선택 이유 · 확인 결과</p>
-<p><a href="devlogs/README.md#01-sportscompass">01 · 2</a> &nbsp; <a href="devlogs/README.md#02-kream">02 · 1</a> &nbsp; <a href="devlogs/README.md#03-nodeverse">03 · 4</a> &nbsp; <a href="devlogs/README.md#포트폴리오">포트폴리오 · 1</a></p>
+<p><a href="devlogs/README.md#01-sportscompass">SportsCompass 2건</a> &nbsp;·&nbsp; <a href="devlogs/README.md#02-kream">KREAM 1건</a><br /><a href="devlogs/README.md#03-nodeverse">NODEVERSE 4건</a> &nbsp;·&nbsp; <a href="devlogs/README.md#포트폴리오">포트폴리오 1건</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="troubleshooting/README.md"><img src="assets/readme/troubleshooting.svg?v=2" width="100%" alt="Troubleshooting" /></a>
 <h3>문제 해결</h3>
 <p>증상 → 원인 → 해결 → 재검증</p>
-<p><a href="troubleshooting/README.md#00-교육과정">00 · 2</a> &nbsp; <a href="troubleshooting/README.md#01-sportscompass">01 · 2</a> &nbsp; <a href="troubleshooting/README.md#02-kream">02 · 1</a> &nbsp; <a href="troubleshooting/README.md#03-nodeverse">03 · 3</a></p>
+<p><a href="troubleshooting/README.md#00-교육과정">교육과정 2건</a> &nbsp;·&nbsp; <a href="troubleshooting/README.md#01-sportscompass">SportsCompass 2건</a><br /><a href="troubleshooting/README.md#02-kream">KREAM 1건</a> &nbsp;·&nbsp; <a href="troubleshooting/README.md#03-nodeverse">NODEVERSE 3건</a></p>
 </td>
 </tr>
 <tr>
@@ -154,7 +154,7 @@
 <a href="learning/README.md"><img src="assets/readme/learning.svg?v=2" width="100%" alt="Learning notes" /></a>
 <h3>학습 노트</h3>
 <p>개념 · 직접 실행한 예제 · 적용</p>
-<p><a href="learning/README.md#00-교육과정">00 · 8</a> &nbsp; <a href="learning/README.md#01-sportscompass">01 · 2</a> &nbsp; <a href="learning/README.md#02-kream">02 · 1</a> &nbsp; <a href="learning/README.md#03-nodeverse">03 · 3</a></p>
+<p><a href="learning/README.md#00-교육과정">교육과정 8건</a> &nbsp;·&nbsp; <a href="learning/README.md#01-sportscompass">SportsCompass 2건</a><br /><a href="learning/README.md#02-kream">KREAM 1건</a> &nbsp;·&nbsp; <a href="learning/README.md#03-nodeverse">NODEVERSE 3건</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="templates/README.md"><img src="assets/readme/templates.svg?v=2" width="100%" alt="Templates" /></a>
